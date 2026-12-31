@@ -713,8 +713,6 @@ http://jy.bhzz.today:2026/YY1/WMHS.php?id=524d539ec5fb663b&t=802204363905019412&
 http://211.72.174.95:8138/0.ts
 #EXTINF:-1 group-title="HS港澳台直播",东森新闻台
 http://125.123.66.145:8767/hsj_8ff8838bb3.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",东森新闻台
-http://8.134.101.151/ebcnews
 #EXTINF:-1 group-title="HS港澳台直播",东森洋片台
 https://hrtv.118138.xyz/hr/5Lic5qOu5rSL54mH.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",东森洋片台
@@ -839,6 +837,8 @@ http://8.138.7.223/【公众号：榴芒电视】/wlty.m3u8
 http://api3.52tb.xyz/info?id=376&token=20221127jxwhhemby
 #EXTINF:-1 group-title="HS港澳台直播",纬来体育台
 http://jy.bhzz.today:2026/YY1/WMHS.php?id=c0331d87d7f452e2&t=63773627755443505&line=0&token=xxx
+#EXTINF:-1 group-title="HS港澳台直播",纬来体育台
+http://jy.bhzz.today:2026/YY1/WMHS.php?id=c0331d87d7f452e2&t=122569489536699518&line=1&token=xxx
 #EXTINF:-1 group-title="HS港澳台直播",纬来戏剧台
 http://iptv12k.com:35461/live/test167/12345/1241.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",纬来戏剧台
@@ -856,7 +856,9 @@ http://iptv12k.com:35461/live/test167/12345/1236.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",纬来电影台
 http://zby.lskk.top/cdnlive.php?mode=play&id=79c7f8374ac31ebe8db8767247903099&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W
 #EXTINF:-1 group-title="HS港澳台直播",纬来电影台
-http://jy.bhzz.today:2026/YY1/WMHS.php?id=fc7ad76c4c1e4938&t=930682800252461675&line=0&token=xxx
+http://jy.bhzz.today:2026/YY1/WMHS.php?id=fc7ad76c4c1e4938&t=571723351199299738&line=1&token=xxx
+#EXTINF:-1 group-title="HS港澳台直播",纬来电影台
+https://iptv.yang-1989.xyz/tw/s5v4aq.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",纬来精彩台
 http://61.221.215.25:8800/hls/48/index.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",纬来精彩台
@@ -887,6 +889,8 @@ http://4gtv.cnlive.club/channel/3f07b409/index.m3u8?q=1782639885837
 http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv058
 #EXTINF:-1 group-title="HS港澳台直播",靖天戏剧台
 http://zby.lskk.top/cdnlive.php?mode=play&id=7523f262f2a702630ac401b50879c11c&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W
+#EXTINF:-1 group-title="HS港澳台直播",靖天戏剧台
+http://nmk.ioapk.com:5050/li-4gtv-4gtv058/index.m3u8?proxy=true
 #EXTINF:-1 group-title="HS港澳台直播",靖天日本台
 http://4gtv.cnlive.club/channel/3f1816f7/index.m3u8?q=1782639885837
 #EXTINF:-1 group-title="HS港澳台直播",靖天映画
@@ -923,6 +927,8 @@ https://hrtv.118138.xyz/hr/6Z2W5aSp6LWE6K6v.m3u8
 http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv065
 #EXTINF:-1 group-title="HS港澳台直播",靖天资讯台
 http://zby.lskk.top/cdnlive.php?mode=play&id=14cc21b7b4bf570db94cd3b91fa9dea6&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W
+#EXTINF:-1 group-title="HS港澳台直播",靖天资讯台
+http://220.135.64.124:5050/li-4gtv-4gtv065/index.m3u8?proxy=true
 #EXTINF:-1 group-title="HS港澳台直播",靖洋戏剧台
 http://4gtv.cnlive.club/channel/48117ce7/index.m3u8?q=1782639885837
 #EXTINF:-1 group-title="HS港澳台直播",靖洋戏剧台
@@ -941,6 +947,8 @@ https://hrtv.118138.xyz/hr/6b6Z5Y2O5YG25YOP.m3u8
 https://cdn8.163189.xyz/live/lhox/stream.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",龙华偶像
 http://cdn8.163189.xyz/163189/lhox
+#EXTINF:-1 group-title="HS港澳台直播",龙华偶像
+http://8.fast.hidns.vip/163189/lhox
 #EXTINF:-1 group-title="HS港澳台直播",龙华戏剧
 http://cdn5.163189.xyz/163189/lhxj
 #EXTINF:-1 group-title="HS港澳台直播",龙华戏剧
@@ -959,6 +967,8 @@ https://cdn8.163189.xyz/live/lhxj/stream.m3u8
 https://epg.pw/stream/cf908cfdb24cc4a8297f6f7fd955ca7ef3579e892600280fde9cdcfcffb4e481.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",龙华戏剧
 http://jy.bhzz.today:2026/YY1/WMHS.php?id=c47a015df8a7d023&t=249147651430844083&line=1&token=xxx
+#EXTINF:-1 group-title="HS港澳台直播",龙华戏剧
+http://jy.bhzz.today:2026/YY1/WMHS.php?id=c47a015df8a7d023&t=427852316647779636&line=0&token=xxx
 #EXTINF:-1 group-title="HS港澳台直播",龙华洋片
 http://iptv.4666888.xyz/iptv2A.php?id=60
 #EXTINF:-1 group-title="HS港澳台直播",龙华洋片
@@ -1365,24 +1375,44 @@ http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B7:2C:3B&stream=855304&exte
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B7:2C:3B&stream=595799&extension=ts
 #EXTINF:-1 group-title="HS港澳台直播",SKYNEWS
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B7:2C:3B&stream=823742&extension=ts
-#EXTINF:-1 group-title="HS港澳台直播",新闻
-http://tvcdn.stream3.hndt.com/tv/65bb6966017e100059b75a8500000000_transios/playlist.m3u8?wsSecret=7e0c24e5f6fd57875d02ba30a8ad68e4&wsTime=1798531471
-#EXTINF:-1 group-title="HS港澳台直播",文物宝库
-https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=f5f752dede9a5a7bab0d91a01b858bed&wsTime=1798531471
-#EXTINF:-1 group-title="HS港澳台直播",国学
-http://tvcdn.stream3.hndt.com/tv/647f9277018410008cf925e200000000_transios/playlist.m3u8?wsSecret=ffad23dcb80fdc238b32b7274a41575b&wsTime=1798531471
+#EXTINF:-1 group-title="HS港澳台直播",中学生
+http://116.52.173.154:1234/708869532
+#EXTINF:-1 group-title="HS港澳台直播",发现之旅
+http://116.52.173.154:1234/624878970
+#EXTINF:-1 group-title="HS港澳台直播",中国教育1
+http://116.52.173.154:1234/923287154
+#EXTINF:-1 group-title="HS港澳台直播",中国教育2
+http://116.52.173.154:1234/923287211
+#EXTINF:-1 group-title="HS港澳台直播",中国教育4
+http://116.52.173.154:1234/923287339
+#EXTINF:-1 group-title="HS港澳台直播",经典香港电影
+http://116.52.173.154:1234/625703337
+#EXTINF:-1 group-title="HS港澳台直播",抗战经典影片
+http://116.52.173.154:1234/617432318
+#EXTINF:-1 group-title="HS港澳台直播",四海钓鱼
+http://116.52.173.154:1234/637444975
+#EXTINF:-1 group-title="HS港澳台直播",中国天气
+http://116.52.173.154:1234/959986621
 #EXTINF:-1 group-title="HS港澳台直播",都市
-http://tvcdn.stream3.hndt.com/tv/65c3fbc5017e1000fde13faa00000000_transios/playlist.m3u8?wsSecret=18861261421fb331c7df5bf04b5aa27e&wsTime=1798531471
-#EXTINF:-1 group-title="HS港澳台直播",公共
-http://tvcdn.stream3.hndt.com/tv/65b93894017e10000ae6b07d00000000_transios/playlist.m3u8?wsSecret=5f0683f79fbc1b894576ada501bceb50&wsTime=1798531471
-#EXTINF:-1 group-title="HS港澳台直播",法治
-http://tvcdn.stream3.hndt.com/tv/65be54a9017e1000af59fb4800000000_transios/playlist.m3u8?wsSecret=2e7959b023520d5ba7200634db5c8a98&wsTime=1798531471
-#EXTINF:-1 group-title="HS港澳台直播",武术
-https://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&txTime=7ABB976A&wsSecret=0abcffec2b726a1b7020d4758e51afd0&wsTime=1798531471
+http://tvcdn.stream3.hndt.com/tv/65c3fbc5017e1000fde13faa00000000_transios/playlist.m3u8?wsSecret=dc433c01806dafba32aee126185fcb17&wsTime=1798610644
 #EXTINF:-1 group-title="HS港澳台直播",河南乡村
-http://tvcdn.stream3.hndt.com/tv/65b8302b017e100019dc540f00000000_transios/playlist.m3u8?wsSecret=e5de37591c5c300b0117046f7fc3b502&wsTime=1798531471
+http://tvcdn.stream3.hndt.com/tv/65b8302b017e100019dc540f00000000_transios/playlist.m3u8?wsSecret=0538ea20ef72ddee7b5d4b2c9d8af463&wsTime=1798610644
+#EXTINF:-1 group-title="HS港澳台直播",新闻
+http://tvcdn.stream3.hndt.com/tv/65bb6966017e100059b75a8500000000_transios/playlist.m3u8?wsSecret=b01c735a595abddd376f9428e25dc5b2&wsTime=1798610644
+#EXTINF:-1 group-title="HS港澳台直播",武术
+https://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&txTime=7ABB976A&wsSecret=dfeca45c38c36e1b95c4aefdbc66e8c4&wsTime=1798610644
+#EXTINF:-1 group-title="HS港澳台直播",公共
+http://tvcdn.stream3.hndt.com/tv/65b93894017e10000ae6b07d00000000_transios/playlist.m3u8?wsSecret=d865662e86511c8afd5d22b3bb57c4b4&wsTime=1798610644
+#EXTINF:-1 group-title="HS港澳台直播",文物宝库
+https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=8ddfd950e11d82d16b684e229071103c&wsTime=1798610644
+#EXTINF:-1 group-title="HS港澳台直播",国学
+http://tvcdn.stream3.hndt.com/tv/647f9277018410008cf925e200000000_transios/playlist.m3u8?wsSecret=ad69c1c91b60877421d0a80af669a624&wsTime=1798610644
 #EXTINF:-1 group-title="HS港澳台直播",电视剧
-http://tvcdn.stream3.hndt.com/tv/65bd329b017e1000648cd2ed00000000_transios/playlist.m3u8?wsSecret=fe287100df0f93ffef3294eb11b692fb&wsTime=1798531471
+http://tvcdn.stream3.hndt.com/tv/65bd329b017e1000648cd2ed00000000_transios/playlist.m3u8?wsSecret=54480701be9d6dd98147ac5927d3ad48&wsTime=1798610644
+#EXTINF:-1 group-title="HS港澳台直播",法治
+http://tvcdn.stream3.hndt.com/tv/65be54a9017e1000af59fb4800000000_transios/playlist.m3u8?wsSecret=eb6c2ef6a9656bde627b09c99fad9454&wsTime=1798610644
+#EXTINF:-1 group-title="HS港澳台直播",民生
+http://tvcdn.stream3.hndt.com/tv/65bef28a017e10009c49d5f900000000_transios/playlist.m3u8?wsSecret=1a788cae84cfed33434f66d62a65dcda&wsTime=1798610644
 #EXTINF:-1 group-title="HS港澳台直播",半岛新闻
 http://live-hls-web-aja.getaj.net/AJA/02.m3u8?zshijd
 #EXTINF:-1 group-title="HS港澳台直播",剧集_武林外传
@@ -1391,14 +1421,12 @@ https://lbds.us.ci/21059598
 https://lbds.us.ci/29465853
 #EXTINF:-1 group-title="HS港澳台直播",楚汉骄雄
 https://lbds.us.ci/29465854
-#EXTINF:-1 group-title="HS港澳台直播",2026-12-2817:06:30
+#EXTINF:-1 group-title="HS港澳台直播",2026-12-2922:20:40
 https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/time/time.mp4
 #EXTINF:-1 group-title="HS港澳台直播",4K60PHLG-HEVC-EAC3测试
 https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/hlg4kvideo/playlist.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",4K60PSDR-H264-AAC测试
 https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/sdr4kvideo/playlist.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",KNBC
-https://nbculocallive.akamaized.net/hls/live/2037084/losangeles/stream1/master.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",RTMApetito
 https://d1sq2slp9afh7o.cloudfront.net/smil:apetito/chunklist_b2596000_slENG.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",RTMAura
@@ -1409,142 +1437,138 @@ https://d1sq2slp9afh7o.cloudfront.net/smil:fitrah/chunklist_b2596000_slENG.m3u8
 https://d1sq2slp9afh7o.cloudfront.net/smil:lead/chunklist_b2596000_slENG.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",东森美洲
 http://38.64.72.148/hls/modn/list/2016/chunklist0.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",西藏藏语
-http://111.230.238.223:1905/u/hukQA3yBfGka2ir5SWppdiN0/relay/xizang-tibetan.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",CETV2
-http://106.59.3.189:55555/rtp/239.200.201.121:8780
 #EXTINF:-1 group-title="HS港澳台直播",CETV4
 http://110.40.170.5:8890/diai/live_iptv.php?id=43&token=sfjfd78tfk
-#EXTINF:-1 group-title="HS港澳台直播",中国天气
-http://118.79.113.114:6000/rtp/226.0.2.103:8736
-#EXTINF:-1 group-title="HS港澳台直播",CGTN英语
-http://61.138.99.166:10080/hls/20/index.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",CGTN俄语
-http://61.138.99.166:10080/hls/22/index.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",重温经典
-http://173.208.212.130:8181/1080p/cwjd.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",书画
+http://qwrt.ansun.de5.net:7088/%E4%B8%93%E4%B8%9A/%E4%B9%A6%E7%94%BB%E9%A2%91%E9%81%93
 #EXTINF:-1 group-title="HS港澳台直播",重温经典
 http://204.12.221.218:8181/3m1080p/cwjd.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",重温经典
-http://106.120.39.118:4022/rtp/225.1.8.39:8002
+http://104.152.209.49:8181/720p/cwjd.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",重温经典
+http://173.208.212.130:8181/1080p/cwjd.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",华数少儿动画
 http://222.141.132.249:8888/rtp/225.1.4.189:1238
 #EXTINF:-1 group-title="HS港澳台直播",华数少儿动画
 http://42.237.222.218:8899/rtp/225.1.4.189:1238
 #EXTINF:-1 group-title="HS港澳台直播",华数少儿动画
+http://112.66.101.175:4022/rtp/239.253.64.232:5140
+#EXTINF:-1 group-title="HS港澳台直播",华数少儿动画
 http://114.254.36.150:8888/rtp/239.3.1.199:9000
 #EXTINF:-1 group-title="HS港澳台直播",华数少儿动画
-http://114.254.95.167:4022/rtp/239.3.1.199:9000
+http://1.203.174.137:8180/rtp/225.1.8.207:9000
 #EXTINF:-1 group-title="HS港澳台直播",华数少儿动画
-http://106.120.39.118:4022/rtp/225.1.8.207:9000
-#EXTINF:-1 group-title="HS港澳台直播",华数少儿动画
-http://124.64.223.62:8686/rtp/239.3.1.199:9000
+http://223.198.224.20:4000/rtp/239.253.64.163:5140
 #EXTINF:-1 group-title="HS港澳台直播",华数少儿动画
 http://114.254.33.111:18888/rtp/239.3.1.199:9000
+#EXTINF:-1 group-title="HS港澳台直播",华数动画
+http://1.203.174.137:8180/rtp/225.1.8.240:4120
 #EXTINF:-1 group-title="HS港澳台直播",华数动画
 http://114.254.33.111:18888/rtp/239.3.1.80:4120
 #EXTINF:-1 group-title="HS港澳台直播",华数动画
 http://124.64.223.62:8686/rtp/239.3.1.80:4120
-#EXTINF:-1 group-title="HS港澳台直播",华数动画
-http://14.109.225.8:4022/rtp/235.254.198.87:1624
 #EXTINF:-1 group-title="HS港澳台直播",华数喜剧影院
-http://14.109.225.8:4022/rtp/235.254.198.98:1668
-#EXTINF:-1 group-title="HS港澳台直播",华数喜剧影院
-http://114.254.95.167:4022/rtp/239.3.1.91:4120
+http://112.66.101.175:4022/rtp/239.253.64.233:5140
 #EXTINF:-1 group-title="HS港澳台直播",华数喜剧影院
 http://124.64.223.62:8686/rtp/239.3.1.91:4120
 #EXTINF:-1 group-title="HS港澳台直播",华数喜剧影院
+http://114.254.95.167:4022/rtp/239.3.1.91:4120
+#EXTINF:-1 group-title="HS港澳台直播",华数喜剧影院
 http://114.254.33.111:18888/rtp/239.3.1.91:4120
 #EXTINF:-1 group-title="HS港澳台直播",华数喜剧影院
-http://106.120.39.118:4022/rtp/225.1.8.251:4120
+http://223.198.224.20:4000/rtp/239.253.64.233:5140
 #EXTINF:-1 group-title="HS港澳台直播",华数动作影院
-http://124.64.223.62:8686/rtp/239.3.1.92:4120
+http://112.66.101.175:4022/rtp/239.253.64.220:5140
 #EXTINF:-1 group-title="HS港澳台直播",华数动作影院
-http://14.109.225.8:4022/rtp/235.254.198.99:1672
+http://114.254.95.167:4022/rtp/239.3.1.92:4120
 #EXTINF:-1 group-title="HS港澳台直播",华数动作影院
 http://114.254.33.111:18888/rtp/239.3.1.92:4120
 #EXTINF:-1 group-title="HS港澳台直播",华数动作影院
-http://106.120.39.118:4022/rtp/225.1.8.252:4120
+http://1.203.174.137:8180/rtp/225.1.8.252:4120
 #EXTINF:-1 group-title="HS港澳台直播",华数动作影院
-http://114.254.95.167:4022/rtp/239.3.1.92:4120
+http://223.198.224.20:4000/rtp/239.253.64.220:5140
+#EXTINF:-1 group-title="HS港澳台直播",华数家庭影院
+http://112.66.101.175:4022/rtp/239.253.64.225:5140
 #EXTINF:-1 group-title="HS港澳台直播",华数家庭影院
 http://114.254.95.167:4022/rtp/239.3.1.93:4120
 #EXTINF:-1 group-title="HS港澳台直播",华数家庭影院
+http://223.198.224.20:4000/rtp/239.253.64.225:5140
+#EXTINF:-1 group-title="HS港澳台直播",华数家庭影院
 http://114.254.33.111:18888/rtp/239.3.1.93:4120
-#EXTINF:-1 group-title="HS港澳台直播",华数家庭影院
-http://14.109.225.8:4022/rtp/235.254.198.100:1676
-#EXTINF:-1 group-title="HS港澳台直播",华数家庭影院
-http://124.64.223.62:8686/rtp/239.3.1.93:4120
-#EXTINF:-1 group-title="HS港澳台直播",华数家庭影院
-http://106.120.39.118:4022/rtp/225.1.8.253:4120
+#EXTINF:-1 group-title="HS港澳台直播",华数星影
+http://1.203.174.137:8180/rtp/225.1.8.254:4120
 #EXTINF:-1 group-title="HS港澳台直播",华数星影
 http://114.254.33.111:18888/rtp/239.3.1.94:4120
 #EXTINF:-1 group-title="HS港澳台直播",华数星影
 http://124.64.223.62:8686/rtp/239.3.1.94:4120
-#EXTINF:-1 group-title="HS港澳台直播",华数星影
-http://106.120.39.118:4022/rtp/225.1.8.254:4120
-#EXTINF:-1 group-title="HS港澳台直播",华数经典电影
-http://42.237.222.218:8899/rtp/225.1.4.175:1233
 #EXTINF:-1 group-title="HS港澳台直播",华数经典电影
 http://222.141.132.249:8888/rtp/225.1.4.175:1233
 #EXTINF:-1 group-title="HS港澳台直播",华数经典电影
-http://114.254.95.167:4022/rtp/239.3.1.195:9024
+http://42.237.222.218:8899/rtp/225.1.4.175:1233
 #EXTINF:-1 group-title="HS港澳台直播",华数经典电影
-http://106.120.39.118:4022/rtp/225.1.8.203:9024
+http://112.66.101.175:4022/rtp/239.253.64.227:5140
 #EXTINF:-1 group-title="HS港澳台直播",华数经典电影
-http://124.64.223.62:8686/rtp/239.3.1.195:9024
-#EXTINF:-1 group-title="HS港澳台直播",华数热播剧场
-http://42.237.222.218:8899/rtp/225.1.4.190:1239
+http://1.203.174.137:8180/rtp/225.1.8.203:9024
+#EXTINF:-1 group-title="HS港澳台直播",华数经典电影
+http://223.198.224.20:4000/rtp/239.253.64.227:5140
+#EXTINF:-1 group-title="HS港澳台直播",华数经典电影
+http://114.254.33.111:18888/rtp/239.3.1.195:9024
 #EXTINF:-1 group-title="HS港澳台直播",华数热播剧场
 http://222.141.132.249:8888/rtp/225.1.4.190:1239
 #EXTINF:-1 group-title="HS港澳台直播",华数热播剧场
+http://42.237.222.218:8899/rtp/225.1.4.190:1239
+#EXTINF:-1 group-title="HS港澳台直播",华数热播剧场
+http://112.66.101.175:4022/rtp/239.253.64.211:5140
+#EXTINF:-1 group-title="HS港澳台直播",华数热播剧场
 http://114.254.95.167:4022/rtp/239.3.1.194:9020
 #EXTINF:-1 group-title="HS港澳台直播",华数热播剧场
-http://106.120.39.118:4022/rtp/225.1.8.202:9020
+http://1.203.174.137:8180/rtp/225.1.8.202:9020
 #EXTINF:-1 group-title="HS港澳台直播",华数热播剧场
-http://124.64.223.62:8686/rtp/239.3.1.194:9020
-#EXTINF:-1 group-title="HS港澳台直播",华数热播剧场
-http://114.254.33.111:18888/rtp/239.3.1.194:9020
+http://223.198.224.20:4000/rtp/239.253.64.211:5140
 #EXTINF:-1 group-title="HS港澳台直播",华数魅力时尚
 http://222.141.132.249:8888/rtp/225.1.4.205:1253
 #EXTINF:-1 group-title="HS港澳台直播",华数魅力时尚
 http://42.237.222.218:8899/rtp/225.1.4.205:1253
 #EXTINF:-1 group-title="HS港澳台直播",华数魅力时尚
-http://114.254.95.167:4022/rtp/239.3.1.196:9012
+http://112.66.101.175:4022/rtp/239.253.64.231:5140
 #EXTINF:-1 group-title="HS港澳台直播",华数魅力时尚
-http://106.120.39.118:4022/rtp/225.1.8.204:9012
+http://223.198.224.20:4000/rtp/239.253.64.231:5140
+#EXTINF:-1 group-title="HS港澳台直播",华数魅力时尚
+http://1.203.174.137:8180/rtp/225.1.8.204:9012
 #EXTINF:-1 group-title="HS港澳台直播",华数魅力时尚
 http://114.254.33.111:18888/rtp/239.3.1.196:9012
-#EXTINF:-1 group-title="HS港澳台直播",华数魅力时尚
-http://124.64.223.62:8686/rtp/239.3.1.196:9012
 #EXTINF:-1 group-title="HS港澳台直播",华数城市剧场
-http://106.120.39.118:4022/rtp/225.1.8.227:4120
+http://112.66.101.175:4022/rtp/239.253.64.218:5140
 #EXTINF:-1 group-title="HS港澳台直播",华数城市剧场
-http://114.254.33.111:18888/rtp/239.3.1.67:4120
+http://1.203.174.137:8180/rtp/225.1.8.227:4120
 #EXTINF:-1 group-title="HS港澳台直播",华数城市剧场
-http://124.64.223.62:8686/rtp/239.3.1.67:4120
+http://223.198.224.20:4000/rtp/239.253.64.218:5140
 #EXTINF:-1 group-title="HS港澳台直播",华数军旅剧场
-http://124.64.223.62:8686/rtp/239.3.1.68:4120
+http://112.66.101.175:4022/rtp/239.253.64.228:5140
 #EXTINF:-1 group-title="HS港澳台直播",华数军旅剧场
-http://106.120.39.118:4022/rtp/225.1.8.228:4120
+http://114.254.95.167:4022/rtp/239.3.1.68:4120
 #EXTINF:-1 group-title="HS港澳台直播",华数军旅剧场
 http://114.254.33.111:18888/rtp/239.3.1.68:4120
 #EXTINF:-1 group-title="HS港澳台直播",华数军旅剧场
-http://114.254.95.167:4022/rtp/239.3.1.68:4120
+http://124.64.223.62:8686/rtp/239.3.1.68:4120
 #EXTINF:-1 group-title="HS港澳台直播",华数古装剧场
-http://106.120.39.118:4022/rtp/225.1.8.229:4120
-#EXTINF:-1 group-title="HS港澳台直播",光影
-http://61.138.99.166:10080/hls/101/index.m3u8
+http://112.66.101.175:4022/rtp/239.253.64.221:5140
+#EXTINF:-1 group-title="HS港澳台直播",华数古装剧场
+http://1.203.174.137:8180/rtp/225.1.8.229:4120
+#EXTINF:-1 group-title="HS港澳台直播",华数古装剧场
+http://223.198.224.20:4000/rtp/239.253.64.221:5140
 #EXTINF:-1 group-title="HS港澳台直播",淘剧场
 http://124.64.223.62:8686/rtp/239.3.1.95:8001
 #EXTINF:-1 group-title="HS港澳台直播",淘剧场
+http://1.203.174.137:8180/rtp/225.1.8.37:8002
+#EXTINF:-1 group-title="HS港澳台直播",淘剧场
 http://114.254.33.111:18888/rtp/239.3.1.95:8001
 #EXTINF:-1 group-title="HS港澳台直播",淘娱乐
-http://124.64.223.62:8686/rtp/239.3.1.100:8001
-#EXTINF:-1 group-title="HS港澳台直播",淘娱乐
-http://106.120.39.118:4022/rtp/225.1.8.61:8002
-#EXTINF:-1 group-title="HS港澳台直播",淘娱乐
 http://114.254.33.111:18888/rtp/239.3.1.100:8001
+#EXTINF:-1 group-title="HS港澳台直播",淘娱乐
+http://1.203.174.137:8180/rtp/225.1.8.61:8002
+#EXTINF:-1 group-title="HS港澳台直播",中国交通
+http://114.254.95.167:4022/rtp/239.3.1.188:8001
 #EXTINF:-1 group-title="HS港澳台直播",中国交通
 http://114.254.36.150:8888/rtp/239.3.1.188:8001
 #EXTINF:-1 group-title="HS港澳台直播",中国交通
@@ -1554,6 +1578,8 @@ http://204315.xyz:20204/rtp/233.18.204.49:5140
 #EXTINF:-1 group-title="HS港澳台直播",都市剧场
 http://sagrad.org:8181/3m1080p/dsjchd.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",都市剧场
+http://107.150.60.122/live/dsjchd.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",都市剧场
 http://173.208.212.130:8181/1080p/dsjchd.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",武进新闻
 https://live.wjyanghu.com/live/CH1.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
@@ -1561,8 +1587,12 @@ https://live.wjyanghu.com/live/CH1.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%
 http://live.wjyanghu.com/live/CH1.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 #EXTINF:-1 group-title="HS港澳台直播",扬州城市
 https://cm-wshls.homecdn.com/live/8bd.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",扬州城市
+http://cm-wshls.homecdn.com/live/8bd.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",扬州邗江
 https://cm-wshls.homecdn.com/live/8c3.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",武进生活
+http://live.wjyanghu.com/live/CH2.m3u8?zjiangsd
 #EXTINF:-1 group-title="HS港澳台直播",揭阳综合
 http://113.65.163.139:4333/rtp/239.77.0.229:5146
 #EXTINF:-1 group-title="HS港澳台直播",揭阳综合
@@ -1570,43 +1600,47 @@ http://14.157.24.38:2345/rtp/239.77.0.229:5146
 #EXTINF:-1 group-title="HS港澳台直播",广西新闻
 http://173.208.212.130:8181/720p/gxxw.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",广西新闻
-http://38.75.136.137:98/gslb/dsdqbv/gxxw.m3u8?auth=test20251009
-#EXTINF:-1 group-title="HS港澳台直播",广西新闻
 http://204.12.221.218:8181/3m1080p/gxxw.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",项城新闻
+http://play-hsbj.vzan.com/978354/446938712125478466/live.m3u8?zbid=978354&tpid=1651937429
+#EXTINF:-1 group-title="HS港澳台直播",项城新闻
+https://play-hsbj.vzan.com/978354/446938712125478466/live.m3u8?zbid=978354&tpid=1651937429
 #EXTINF:-1 group-title="HS港澳台直播",湖南都市
-http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4NTMxMjEyJnV1aWQ9ZDVkMmJjYzQyYWUyNGRmYWE0OGNhZGU4NmM3ZDgzZTgmcz01NzUyMGEyMmQyNTM5YzhkYjE2MTE1NmFlMjY1ZGRjNyZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
-#EXTINF:-1 group-title="HS港澳台直播",湖南经视
-http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4NTMxMjI4JnV1aWQ9YjA5NzMzOTY1NGViNGQ0Mjg1NTc1NTk4YzBlMGU3Zjkmcz0xNmNlZjE5NDhhYzViMDdlZGZiNjEwNWM2NWQ4ODI2YSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4NjE3NjEyJnV1aWQ9YzU4NDkxYzFlNmFkNDA4MzkwMjMwY2I4MGMyNDQxYTkmcz1iNDA2ZWJjMGFhNjE4MzdjOTg5MTMwODVmZmIxMWRhNCZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
 #EXTINF:-1 group-title="HS港澳台直播",湖南电视剧
-http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1hbF9waG9uZTMmZXM9MTc5ODUzMTI2MiZ1dWlkPThhZTY2ZTNlNzlmNjQ5ZTZiOTk5MTE2ZmVkODQ4OGNjJnM9ZWEzZjg5YTdiZWM0NGUyZWY5YzZmZTI1ODI4M2Y2NmImdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1hbF9waG9uZTMmZXM9MTc5ODYxNzY2MiZ1dWlkPTk3ZWE3M2Q0M2NhYzRhZTk5ZTEzODRjYWU4MWIyNWFmJnM9MWMzYmNjZDM4YmYxZDEyYmE3ZDI2NDIyMTVjNzczZmMmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA
 #EXTINF:-1 group-title="HS港澳台直播",湖南爱晚
-http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4NTMxMjA0JnV1aWQ9OTcxZmUyMmFmNmY5NGQyZWJmZWRlNzFlZTJlYWM0YTcmcz1jYTQ0ODVmNmFiZDA2MjhkMjhjNTg5M2I4YjY0MDkxMyZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
+http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5ODYxNzYwNCZ1dWlkPWE1OWIwMDkwZTc1OTRlNDM4YTA3NDcwZGQyN2M4MTMzJnM9YWVmY2JjNjllMDYxZmY1N2U1YjdhOTMwMzdiNjM0YzMmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA
 #EXTINF:-1 group-title="HS港澳台直播",湖南娱乐
-http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5ODUzMTIyMCZ1dWlkPWM4ODhhODhiOWZjYTRiMTViZTEyYjcwYzdjZGJjYmMyJnM9OWFlN2UyYmFkNTA0ZDE5ZWQ4MzBjZTg4YWFhYWFiMzAmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA
-#EXTINF:-1 group-title="HS港澳台直播",湖南国际
-http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4NTMxMjUzJnV1aWQ9Mzc5NzM0YjU1ODExNDcyOWE3OWI5OTQyOGZjNDMwNTYmcz05MjViZGRhMTcxNjg2MGNkMjdjNTBjNmY3MjlhOTFiOSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
+http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5ODYxNzYyMSZ1dWlkPTJkNDU0NDcwODRjNzRkNGViNGNiNDA3MzBmOGUxZjZlJnM9MDQ0Mzg2NDhlODZjZDFmMThlOGZmY2E5ODA3NmZlZmQmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA
 #EXTINF:-1 group-title="HS港澳台直播",长沙新闻综合
-http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4NTMxMjcwJnV1aWQ9NDg5YmMxZDVjNTg3NDg3YTg1OGI4YmQ1YzZmNTE5NzEmcz00NmY1NjVhMGNiMmUwZDFjNzMzZTI1MDU5NDJkOGYzYyZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
+http://phonehw.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWh3X3Bob25lJmVzPTE3OTg2MTc2NzAmdXVpZD0zNjBmMDY5Njc2NTk0MTIwOWNiMzEzMDExNGE4MzBiNiZzPTY2NGFiNWE4NGVlOTYwNzU2ZDdiNmQxNTAzMmQxNDdjJnVpZD0mbmR2PWlvcy02LjUuMCZ2PTImYXM9MCZfY2FyQ29kZT0w/CSXWMPP360.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",重庆新闻
+http://38.75.136.137:98/gslb/dsdqbv/cqxw.m3u8?auth=test20251009
+#EXTINF:-1 group-title="HS港澳台直播",四川经济
+http://173.208.212.130:8181/1080p/sctv2.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",四川新闻
+http://173.208.212.130:8181/1080p/sctv4.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",四川文化旅游
-http://107.150.60.122/live/sctv3.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",内蒙古新闻综合
-http://61.138.99.166:10080/hls/32/index.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",包头新闻综合
-http://61.138.99.166:10080/hls/26/index.m3u8
+http://118.122.144.115:8888/newlive/live/hls/35/live.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",四川文化旅游
+http://173.208.212.130:8181/1080p/sctv3.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",澳门综艺
 http://zby.lskk.top/cdnlive.php?mode=play&id=d04f05c8bc0813b5d89eeafb2f0eaea8&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W
+#EXTINF:-1 group-title="HS港澳台直播",澳视澳门
+https://globallive.tdm.com.mo/ch1/ch1.live/playlist.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",TVB1
 http://jy.bhzz.today:2026/YY1/WMHS.php?id=b71dd076e70fa0d6&t=356516503650968483&line=0&token=xxx
 #EXTINF:-1 group-title="HS港澳台直播",黄金翡翠
-http://jy.bhzz.today:2026/YY1/WMHS.php?id=2783370d0045a117&t=755560443355866004&line=1&token=xxx
+http://jy.bhzz.today:2026/YY1/WMHS.php?id=2783370d0045a117&t=985243973122642641&line=2&token=xxx
 #EXTINF:-1 group-title="HS港澳台直播",HOY77
-http://jy.bhzz.today:2026/YY1/WMHS.php?id=4e227d783eb0cd91&t=1079348669402087589&line=2&token=xxx
+http://jy.bhzz.today:2026/YY1/WMHS.php?id=4e227d783eb0cd91&t=541727835979137035&line=0&token=xxx
 #EXTINF:-1 group-title="HS港澳台直播",HOY76
 http://cdn5.163189.xyz/163189/hoy76
 #EXTINF:-1 group-title="HS港澳台直播",HOY76
-http://jy.bhzz.today:2026/YY1/WMHS.php?id=13e4296292c012fb&t=550657358816179103&line=0&token=xxx
+http://jy.bhzz.today:2026/YY1/WMHS.php?id=13e4296292c012fb&t=966185106918925488&line=2&token=xxx
 #EXTINF:-1 group-title="HS港澳台直播",HOY78
-http://jy.bhzz.today:2026/YY1/WMHS.php?id=923e3765eebb6f11&t=738599445614168921&line=0&token=xxx
+http://jy.bhzz.today:2026/YY1/WMHS.php?id=923e3765eebb6f11&t=1091995766780159597&line=2&token=xxx
 #EXTINF:-1 group-title="HS港澳台直播",八度空间
 https://cdn3.indevs.in/stream/live/8tv/
 #EXTINF:-1 group-title="HS港澳台直播",龙祥电影
@@ -1614,129 +1648,401 @@ http://jy.bhzz.today:2026/YY1/WMHS.php?id=6f021ad5b758b2a8&t=911960020880798391&
 #EXTINF:-1 group-title="HS港澳台直播",龙华日韩
 http://8.fast.hidns.vip/163189/lhrh
 #EXTINF:-1 group-title="HS港澳台直播",天映经典
-http://jy.bhzz.today:2026/YY1/WMHS.php?id=95fbe855a1df5dc7&t=1259552355004903&line=0&token=xxx
-#EXTINF:-1 group-title="HS港澳台直播",东森美洲
-http://38.64.72.148:80/hls/modn/list/2016/playlist.m3u8
+http://jy.bhzz.today:2026/YY1/WMHS.php?id=95fbe855a1df5dc7&t=448448720223384476&line=1&token=xxx
 #EXTINF:-1 group-title="HS港澳台直播",now新闻
 http://cdn5.163189.xyz/163189/now
 #EXTINF:-1 group-title="HS港澳台直播",TVB黄金华剧
 http://jy.bhzz.today:2026/YY1/WMHS.php?id=847b114f43ab7eb8&t=1106047820883497686&line=2&token=xxx
-#EXTINF:-1 group-title="HS港澳台直播",CHU
-http://cdn5.163189.xyz/163189/chu
-#EXTINF:-1 group-title="HS港澳台直播",睛彩广场舞
-http://124.64.223.62:8686/rtp/239.3.1.128:8001
+#EXTINF:-1 group-title="HS港澳台直播",天津体育
+http://sagrad.org:8181/3m1080p/tjtv5.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",睛彩广场舞
 http://114.254.33.111:18888/rtp/239.3.1.128:8001
-#EXTINF:-1 group-title="HS港澳台直播",狄仁杰
-https://lunbo.ottiptv.cc/yy/1351755386
-#EXTINF:-1 group-title="HS港澳台直播",渴望
-https://lunbo.ottiptv.cc/yy/1354930963
-#EXTINF:-1 group-title="HS港澳台直播",娘亲舅大
-https://lunbo.ottiptv.cc/yy/1354932360
-#EXTINF:-1 group-title="HS港澳台直播",叛逆者
-https://lunbo.ottiptv.cc/yy/1382736868
-#EXTINF:-1 group-title="HS港澳台直播",远去的飞鹰
-https://lunbo.ottiptv.cc/yy/1354930912
-#EXTINF:-1 group-title="HS港澳台直播",仙剑风云再起
-https://lunbo.ottiptv.cc/yy/1354933556
-#EXTINF:-1 group-title="HS港澳台直播",宫锁珠帘
-https://lunbo.ottiptv.cc/yy/1354926666
+#EXTINF:-1 group-title="HS港澳台直播",睛彩广场舞
+http://124.64.223.62:8686/rtp/239.3.1.128:8001
+#EXTINF:-1 group-title="HS港澳台直播",BeijingSatelliteTV(2160p)
+http://114.239.70.69:5180/TVOD/play/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864KHDR
 #EXTINF:-1 group-title="HS港澳台直播",HarbinLifestyleChannel
 http://livenew.bingchengxinwen.cn/shpd_sd/sd/live.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",IPTV3综艺
-http://60.13.52.236:65500/newlive/live/hls/3/live.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",IPTV动作影院
-http://61.138.99.166:10080/hls/113/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",南京科教
+http://221.226.51.220:50081/newlive/live/hls/43/live.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",新时代1
 http://jy.bhzz.today:2026/YY1/WMHS.php?id=94ab762aeca438e9&t=1027204246669859064&line=1&token=xxx
-#EXTINF:-1 group-title="HS港澳台直播",新时代2
-http://jy.bhzz.today:2026/YY1/WMHS.php?id=311e21b721c0b762&t=1060699525771443971&line=0&token=xxx
 #EXTINF:-1 group-title="HS港澳台直播",无线卫星亚洲
-http://jy.bhzz.today:2026/YY1/WMHS.php?id=84c9990043a8c6ef&t=485787662956502252&line=0&token=xxx
-#EXTINF:-1 group-title="HS港澳台直播",真心想让你幸福
-https://lunbo.ottiptv.cc/yy/1382736876
-#EXTINF:-1 group-title="HS港澳台直播",神探狄仁杰1
-https://lunbo.ottiptv.cc/yy/1354930934
+http://jy.bhzz.today:2026/YY1/WMHS.php?id=84c9990043a8c6ef&t=167323835928526928&line=1&token=xxx
+#EXTINF:-1 group-title="HS港澳台直播",湖南国际
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4NjE3NjU0JnV1aWQ9MjA5NTY3NDU0MzE4NDI5NWFhYmFiZTM0ZTM0ODhiMmUmcz1kOWQ5NmZlZjM3MjFkYWNmMTgzNWZlNjYyZWE1MTJiYiZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
+#EXTINF:-1 group-title="HS港澳台直播",湖南经视
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4NjE3NjI5JnV1aWQ9MGJlMTg4Mzg1MTdiNDRmMzg4MWQ5MDI5N2RkMjRmOTYmcz00ZjNkZDc4NDAyY2I2OGE0YmJhNWI5NWFkODYwOWVhMSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
+#EXTINF:-1 group-title="HS港澳台直播",CGTN
+http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/cctvnews/1000/index.m3u8?msisdn=2026123010024482183d9fb4de4ad2b0f4be7cd48a907a&mdspid=&spid=699004&netType=0&sid=2202196407&pid=2028597139&timestamp=20261230100244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609017205&ParentNodeID=-99&assertID=2202196407&client_ip=218.28.233.106&SecurityKey=20261230100244&promotionId=&mvid=2202196407&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=604669f440f7373c4a2a50db5b8732bd
 #EXTINF:-1 group-title="HS港澳台直播",CGTN俄语
-http://hlsztemgsplive.miguvideo.com:8080/envivo_v/2018/SD/cctv/eyu/1000/index.m3u8?msisdn=20261229100243df24516693834755b31f87f7d7ed5635&mdspid=&spid=699004&netType=0&sid=2200179332&pid=2028597139&timestamp=20261229100243&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609006446&ParentNodeID=-99&assertID=2200179332&client_ip=218.28.233.106&SecurityKey=20261229100243&promotionId=&mvid=2200179332&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=ca6c849843b7445676e46d30639d03bf
+http://hlsztemgsplive.miguvideo.com:8080/envivo_v/2018/SD/cctv/eyu/1000/index.m3u8?msisdn=2026123010024320b5ebc2cb7a43d494c0c830abb3410c&mdspid=&spid=699004&netType=0&sid=2200179332&pid=2028597139&timestamp=20261230100243&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609006446&ParentNodeID=-99&assertID=2200179332&client_ip=218.28.233.106&SecurityKey=20261230100243&promotionId=&mvid=2200179332&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=29b1ba092a7b105ceb2e2a35f150607f
 #EXTINF:-1 group-title="HS港澳台直播",CGTN纪录
-http://hlsztemgsplive.miguvideo.com:8080/envivo_v/2018/SD/cctv/doc/1000/index.m3u8?msisdn=20261229100242f7aa7362c3fd4c11be4cd7aaa292cb14&mdspid=&spid=699004&netType=0&sid=2200179356&pid=2028597139&timestamp=20261229100242&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609006487&ParentNodeID=-99&assertID=2200179356&client_ip=218.28.233.106&SecurityKey=20261229100242&promotionId=&mvid=2200179356&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=69599cc618684fa3691419ae0703e29c
+http://hlsztemgsplive.miguvideo.com:8080/envivo_v/2018/SD/cctv/doc/1000/index.m3u8?msisdn=20261230100242fa1b2025f4cc4adfaee0dff9fb91d4d4&mdspid=&spid=699004&netType=0&sid=2200179356&pid=2028597139&timestamp=20261230100242&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609006487&ParentNodeID=-99&assertID=2200179356&client_ip=218.28.233.106&SecurityKey=20261230100242&promotionId=&mvid=2200179356&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=eab2584219647dff8b65bc08fc6a2c59
+#EXTINF:-1 group-title="HS港澳台直播",CGTN纪录
+http://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",CGTN西语
+http://hlsztemgsplive.miguvideo.com:8080/envivo_v/2018/SD/cctv/xibanya/1000/index.m3u8?msisdn=20261230100243765cdf6f395d4d989dc02f087c2f0c54&mdspid=&spid=699004&netType=0&sid=2200179337&pid=2028597139&timestamp=20261230100243&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609006450&ParentNodeID=-99&assertID=2200179337&client_ip=218.28.233.106&SecurityKey=20261230100243&promotionId=&mvid=2200179337&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=ff2d859252222d4b1a416c1603a4fa98
 #EXTINF:-1 group-title="HS港澳台直播",CGTN阿语
-http://hlsztemgsplive.miguvideo.com:8080/envivo_v/SD/cctv/alabo/1000/index.m3u8?msisdn=2026122910024237c89ecfebf347e3ad862bbcebdc518e&mdspid=&spid=699004&netType=0&sid=2200179303&pid=2028597139&timestamp=20261229100242&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609154345&ParentNodeID=-99&assertID=2200179303&client_ip=218.28.233.106&SecurityKey=20261229100242&promotionId=&mvid=2200179303&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=516e0d6e114fbb10c13a99851b937885
+http://hlsztemgsplive.miguvideo.com:8080/envivo_v/SD/cctv/alabo/1000/index.m3u8?msisdn=202612301002438675ca735cba479dbb435cb387d5be32&mdspid=&spid=699004&netType=0&sid=2200179303&pid=2028597139&timestamp=20261230100243&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609154345&ParentNodeID=-99&assertID=2200179303&client_ip=218.28.233.106&SecurityKey=20261230100243&promotionId=&mvid=2200179303&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=3638856fa1428f1f31455a78228059b0
 #EXTINF:-1 group-title="HS港澳台直播",CETV4
 http://27.223.9.202:4001/rtp/239.253.254.116:8000
-#EXTINF:-1 group-title="HS港澳台直播",体育休闲
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/jstiyu/600/index.m3u8?msisdn=2026122910024770a326f97b3f4865a7c63b0794b3a008&mdspid=&spid=699067&netType=0&sid=5500260554&pid=2028597139&timestamp=20261229100247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=626064707&ParentNodeID=-99&assertID=5500260554&client_ip=218.28.233.106&SecurityKey=20261229100247&promotionId=&mvid=5100186459&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=bb04bc52418ddc551f5ba2053a263bdc
-#EXTINF:-1 group-title="HS港澳台直播",赛事最经典
-http://hlsztemgsplive.miguvideo.com:8080/wd_r3/cctv/saishijingdian/600/index.m3u8?msisdn=202612291002443785b7a999df4fd586e76ffa2771c329&mdspid=&spid=699004&netType=0&sid=5500592947&pid=2028597139&timestamp=20261229100244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=646596895&ParentNodeID=-99&assertID=5500592947&client_ip=218.28.233.106&SecurityKey=20261229100244&promotionId=&mvid=5101034296&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=a98a7d4a382b6752fffa9a09a62f3578
+#EXTINF:-1 group-title="HS港澳台直播",中国农林卫视
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/zgnlws/50/20250804/index.m3u8?msisdn=20261230080242ced37602f28f4e758ea0a8b4a868326f&mdspid=&spid=600572&netType=0&sid=5910022186&pid=2028597139&timestamp=20261230080242&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=956904896&ParentNodeID=-99&assertID=5910022186&client_ip=218.28.233.106&SecurityKey=20261230080242&promotionId=&mvid=5900006709&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=3a3601be13ca90f59916ff7ea3fc2126
+#EXTINF:-1 group-title="HS港澳台直播",HOY78
+http://fast.hidns.vip/163189/hoy78
+#EXTINF:-1 group-title="HS港澳台直播",四海钓鱼
+http://hlsztemgsplive.miguvideo.com:8080/wd_r4/peoplecn/shdiaoyu/600/index.m3u8?msisdn=20261230100244b61cd67217484500bfebdc9bc35c954f&mdspid=&spid=600697&netType=0&sid=5910022184&pid=2028597139&timestamp=20261230100244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=637444975&ParentNodeID=-99&assertID=5910022184&client_ip=218.28.233.106&SecurityKey=20261230100244&promotionId=&mvid=5100132656&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=92971b50f01ae0f6daf793aa6f2a84c4
 #EXTINF:-1 group-title="HS港澳台直播",海南广播电视总台少儿
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/nxwl/50/20251225/index.m3u8?msisdn=2026122912024885eb5aaa471c42938e72a4a33e1901ed&mdspid=&spid=600697&netType=0&sid=5910022328&pid=2028597139&timestamp=20261229120248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=962067523&ParentNodeID=-99&assertID=5910022328&client_ip=218.28.233.106&SecurityKey=20261229120248&promotionId=&mvid=5900006788&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=b43916c593b1e4c5133310bc0bd48507
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/nxwl/50/20251225/index.m3u8?msisdn=202612300802488d557efaaeff43f1af5a8535741ec4a8&mdspid=&spid=600697&netType=0&sid=5910022328&pid=2028597139&timestamp=20261230080248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=962067523&ParentNodeID=-99&assertID=5910022328&client_ip=218.28.233.106&SecurityKey=20261230080248&promotionId=&mvid=5900006788&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=9120427ab3a329c7185b93552b23e1f4
+#EXTINF:-1 group-title="HS港澳台直播",兴隆综合
+http://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",平泉综合
+http://jwcdnqx.hebyun.com.cn/live/pqzh/1500k/tzwj_video.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",昌黎综合
 http://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",吉林影视
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/jlyspd/50/20261014/index.m3u8?msisdn=202612291202499e63bc65e4f043d69b8cd4ec3b70cd8f&mdspid=&spid=600572&netType=0&sid=5910022522&pid=2028597139&timestamp=20261229120249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=968553184&ParentNodeID=-99&assertID=5910022522&client_ip=218.28.233.106&SecurityKey=20261229120249&promotionId=&mvid=5900006892&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=2cb2d591f7609c29530321f05606730a
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/jlyspd/50/20261014/index.m3u8?msisdn=202612300802491de1f1afccda4ba08eb8748b7b84e2ad&mdspid=&spid=600572&netType=0&sid=5910022522&pid=2028597139&timestamp=20261230080249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=968553184&ParentNodeID=-99&assertID=5910022522&client_ip=218.28.233.106&SecurityKey=20261230080249&promotionId=&mvid=5900006892&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=1fc0909096a2fd42440664c8856fcbbf
+#EXTINF:-1 group-title="HS港澳台直播",吉林综艺文化
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/jlzywhpd/50/20261014/index.m3u8?msisdn=202612300802498e767d57c8e14f028f2ff1b6f4bd02ca&mdspid=&spid=600572&netType=0&sid=5910022520&pid=2028597139&timestamp=20261230080249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=968553163&ParentNodeID=-99&assertID=5910022520&client_ip=218.28.233.106&SecurityKey=20261230080249&promotionId=&mvid=5900006893&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=0f1825a1b6ffd724fd007d3f0f92046b
 #EXTINF:-1 group-title="HS港澳台直播",延边朝鲜语综合
 http://srs.iyb983.cn/video/ybtv1/index.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",扬州城市
-http://cm-wshls.homecdn.com/live/8bd.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",扬州邗江
-http://cm-wshls.homecdn.com/live/8c3.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",武进新闻
-http://live.wjyanghu.com/live/CH1.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",延边朝鲜语综合
+https://srs.iyb983.cn/video/ybtv1/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",公共新闻
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/jsgonggong/600/index.m3u8?msisdn=202612300802458b3aab54fa8f4a02ab96e89f0b850bf0&mdspid=&spid=699067&netType=0&sid=5500260520&pid=2028597139&timestamp=20261230080245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=626064693&ParentNodeID=-99&assertID=5500260520&client_ip=218.28.233.106&SecurityKey=20261230080245&promotionId=&mvid=5100186429&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=edd97e68e31c1e14678034dd5701037c
+#EXTINF:-1 group-title="HS港澳台直播",宜兴新闻综合
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/yxxwzh/50/20250604/index.m3u8?msisdn=2026123008024691263516d7e24b738992e1ddf052caab&mdspid=&spid=699067&netType=0&sid=5910022179&pid=2028597139&timestamp=20261230080246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=955227996&ParentNodeID=-99&assertID=5910022179&client_ip=218.28.233.106&SecurityKey=20261230080246&promotionId=&mvid=5900006707&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=3e9b024a0c3cae37c788e960ca1795a3
+#EXTINF:-1 group-title="HS港澳台直播",宿迁新闻综合
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/sqxinwenzonghe/600/index.m3u8?msisdn=202612300802464ff79ed69e7e437993551b9f11bf2fc8&mdspid=&spid=699067&netType=0&sid=5500469357&pid=2028597139&timestamp=20261230080246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639731832&ParentNodeID=-99&assertID=5500469357&client_ip=218.28.233.106&SecurityKey=20261230080246&promotionId=&mvid=5102012616&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=8936d681667a0621e17edddf0fc48287
 #EXTINF:-1 group-title="HS港澳台直播",武进生活
 https://live.wjyanghu.com/live/CH2.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
-#EXTINF:-1 group-title="HS港澳台直播",浙江之声
-http://satellitepull.cnr.cn/live/wxzjzs/playlist.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",安徽影视
-http://112.27.5.218:9901/tsfile/live/1009_1.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",武进生活
+https://live.wjyanghu.com/live/CH2.m3u8?zjiangsd
+#EXTINF:-1 group-title="HS港澳台直播",江苏国际
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/jsguoji/600/index.m3u8?msisdn=20261230080244483ea6ee28c94982a62261f75ec73162&mdspid=&spid=699067&netType=0&sid=5500260577&pid=2028597139&timestamp=20261230080244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=626064674&ParentNodeID=-99&assertID=5500260577&client_ip=218.28.233.106&SecurityKey=20261230080244&promotionId=&mvid=5100186482&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=cde6a555c679c953a6d20d6325e58b96
+#EXTINF:-1 group-title="HS港澳台直播",江苏影视
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/jsyingshi/600/index.m3u8?msisdn=20261230080244d5b3195bd97746e9a8c9557d5515d625&mdspid=&spid=699067&netType=0&sid=5500260517&pid=2028597139&timestamp=20261230080244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=626064697&ParentNodeID=-99&assertID=5500260517&client_ip=218.28.233.106&SecurityKey=20261230080244&promotionId=&mvid=5100186424&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=adf070345c00de9e44a64188be54f7a8
+#EXTINF:-1 group-title="HS港澳台直播",江苏教育
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/jsjiaoyu/600/index.m3u8?msisdn=20261230080244ba67af61b16449c2a2a4e6a7e6300689&mdspid=&spid=699067&netType=0&sid=5500287493&pid=2028597139&timestamp=20261230080244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=628008321&ParentNodeID=-99&assertID=5500287493&client_ip=218.28.233.106&SecurityKey=20261230080244&promotionId=&mvid=5101012819&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=49fcda45ed30bbfdbd263b3d34af7f62
+#EXTINF:-1 group-title="HS港澳台直播",江苏综艺
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/jszongyi/600/index.m3u8?msisdn=2026123008024489f1da9da2424838b3beb46f39d62026&mdspid=&spid=699067&netType=0&sid=5500260513&pid=2028597139&timestamp=20261230080244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=626065193&ParentNodeID=-99&assertID=5500260513&client_ip=218.28.233.106&SecurityKey=20261230080244&promotionId=&mvid=5100186420&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=0da8a02b0decc8ebf84990100105168e
+#EXTINF:-1 group-title="HS港澳台直播",泰州新闻综合
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/tzxinwenzonghe/600/index.m3u8?msisdn=202612300802455c5e2b34b3944e6393e42a39bf6d096c&mdspid=&spid=699067&netType=0&sid=5500469354&pid=2028597139&timestamp=20261230080245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639731818&ParentNodeID=-99&assertID=5500469354&client_ip=218.28.233.106&SecurityKey=20261230080245&promotionId=&mvid=5102012615&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=f6d829477f33ba77cb1f190857e9ed53
+#EXTINF:-1 group-title="HS港澳台直播",盐城新闻综合
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/ycxwzh/50/20250604/index.m3u8?msisdn=20261230080245b986fcfb8f6345af9582543be224c19d&mdspid=&spid=699067&netType=0&sid=5500469360&pid=2028597139&timestamp=20261230080245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639731825&ParentNodeID=-99&assertID=5500469360&client_ip=218.28.233.106&SecurityKey=20261230080245&promotionId=&mvid=5102012617&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=53d17c4d80ac7464811e77f47a428cce
+#EXTINF:-1 group-title="HS港澳台直播",连云港新闻综合
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/lygxinwenzonghe/600/index.m3u8?msisdn=20261230080245b80ba93753064bbcbb859a9464279f6b&mdspid=&spid=699067&netType=0&sid=5500469369&pid=2028597139&timestamp=20261230080245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639731715&ParentNodeID=-99&assertID=5500469369&client_ip=218.28.233.106&SecurityKey=20261230080245&promotionId=&mvid=5102012621&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=8c2a0baf48335bbabc75ca9b9449cfe1
+#EXTINF:-1 group-title="HS港澳台直播",镇江新闻综合
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/zjxwzh/50/20251127/index.m3u8?msisdn=202612300802470f4402858fea4ed6804426e0b3751182&mdspid=&spid=699067&netType=0&sid=5500469365&pid=2028597139&timestamp=20261230080247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639731783&ParentNodeID=-99&assertID=5500469365&client_ip=218.28.233.106&SecurityKey=20261230080247&promotionId=&mvid=5102012619&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=4a4ba6c4c1aab1af4cb2a848cf8de76c
+#EXTINF:-1 group-title="HS港澳台直播",镇江新闻综合
+http://zjtv-wshls.homecdn.com/live/2aa50.m3u8?wsSession=a263bdc5a26cd01b57a80359-170493712215358
+#EXTINF:-1 group-title="HS港澳台直播",ZhejiangTVInternational
+http://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",安徽国际
+http://hsza.f3322.net:4000/rtp/238.1.78.61:6360
 #EXTINF:-1 group-title="HS港澳台直播",广德生活
 http://live.gdtv.ah.cn/live/newsTV.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",武术
-http://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&txTime=7ABB976A&wsSecret=0abcffec2b726a1b7020d4758e51afd0&wsTime=1798531471
-#EXTINF:-1 group-title="HS港澳台直播",广西国际
-http://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f490690f6a36a16e09c79.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",文物宝库
+http://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=aa2530f366eb54b91b599959868f8ecf&wsTime=1798614255
+#EXTINF:-1 group-title="HS港澳台直播",河南公共
+http://tvcdn.stream3.hndt.com/tv/65b93894017e10000ae6b07d00000000_transios/playlist.m3u8?wsSecret=824f32d4c1e1e58c3a0abac346838e0e&wsTime=1798614255
+#EXTINF:-1 group-title="HS港澳台直播",河南新闻
+http://tvcdn.stream3.hndt.com/tv/65bb6966017e100059b75a8500000000_transios/playlist.m3u8?wsSecret=c167ad819a0771f8a16367c8ff8b1ebe&wsTime=1798614255
+#EXTINF:-1 group-title="HS港澳台直播",河南电视剧
+http://tvcdn.stream3.hndt.com/tv/65bd329b017e1000648cd2ed00000000_transios/playlist.m3u8?wsSecret=e9f4adaaf259e1e56a5c98230064732c&wsTime=1798614255
+#EXTINF:-1 group-title="HS港澳台直播",JingmenComprehensiveNewsChannel
+http://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036
+#EXTINF:-1 group-title="HS港澳台直播",海南广播电视总台文旅
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/lntyxx/50/20251225/index.m3u8?msisdn=20261230080248620b4232949144d39f7e4af3c6639cdd&mdspid=&spid=600697&netType=0&sid=5910022329&pid=2028597139&timestamp=20261230080248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=962067526&ParentNodeID=-99&assertID=5910022329&client_ip=218.28.233.106&SecurityKey=20261230080248&promotionId=&mvid=5900006790&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=88db65a883dc235dc88031b610f0a529
+#EXTINF:-1 group-title="HS港澳台直播",海南广播电视总台新闻
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/lnysj/50/20251225/index.m3u8?msisdn=20261230080247e7c85dbed2854b60a21c6c52c3bf4021&mdspid=&spid=600697&netType=0&sid=5910022326&pid=2028597139&timestamp=20261230080247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=962067517&ParentNodeID=-99&assertID=5910022326&client_ip=218.28.233.106&SecurityKey=20261230080247&promotionId=&mvid=5900006789&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=11924f95544d44a493f057e0b464360d
+#EXTINF:-1 group-title="HS港澳台直播",海南广播电视总台社会与法
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/lngg/50/20251225/index.m3u8?msisdn=202612300802489a30a9af1f044666b0da7c07ffd668bc&mdspid=&spid=600697&netType=0&sid=5910022323&pid=2028597139&timestamp=20261230080248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=962045223&ParentNodeID=-99&assertID=5910022323&client_ip=218.28.233.106&SecurityKey=20261230080248&promotionId=&mvid=5900006791&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=e227abd42cad48441745f13fc9ea8bec
+#EXTINF:-1 group-title="HS港澳台直播",GuizhouTV
+http://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",陕西秦腔
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/sxqqpd/50/20250804/index.m3u8?msisdn=202612291202470b220c00befe4b53a6fadf56be841b3e&mdspid=&spid=600572&netType=0&sid=5910022188&pid=2028597139&timestamp=20261229120247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=956909303&ParentNodeID=-99&assertID=5910022188&client_ip=218.28.233.106&SecurityKey=20261229120247&promotionId=&mvid=5900006711&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=8036fcd92f839449157c211c7141315a
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/sxqqpd/50/20250804/index.m3u8?msisdn=20261230080247c51a0c59f1c84cfea0cce85215bd4e70&mdspid=&spid=600572&netType=0&sid=5910022188&pid=2028597139&timestamp=20261230080247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=956909303&ParentNodeID=-99&assertID=5910022188&client_ip=218.28.233.106&SecurityKey=20261230080247&promotionId=&mvid=5900006711&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=a7b66d52adb1e27f08606f2491c0efb0
 #EXTINF:-1 group-title="HS港澳台直播",陕西银龄
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/sxylpd/50/20250804/index.m3u8?msisdn=202612291202477dd45bc947934a64b5a03ebf4a9acf86&mdspid=&spid=600572&netType=0&sid=5910022191&pid=2028597139&timestamp=20261229120247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=956909362&ParentNodeID=-99&assertID=5910022191&client_ip=218.28.233.106&SecurityKey=20261229120247&promotionId=&mvid=5900006714&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=332d6ec80f7b0922cdfbf648ea973a0e
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/sxylpd/50/20250804/index.m3u8?msisdn=202612300802471a67aaeebe544931bdd668b647f2600a&mdspid=&spid=600572&netType=0&sid=5910022191&pid=2028597139&timestamp=20261230080247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=956909362&ParentNodeID=-99&assertID=5910022191&client_ip=218.28.233.106&SecurityKey=20261230080247&promotionId=&mvid=5900006714&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=2fb100aeb6bf9b4af689c1cdfb37f2b6
+#EXTINF:-1 group-title="HS港澳台直播",LanzhouCulture&TourismChannel
+http://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",XinjiangTV2
+http://hls.quklive.com/live/play-sh-21.quklive.com/1777511615189085.m3u8?auth_key=2092871636-a39d8614688744d0b170b856b086ba80-0-33900446b83fa0b5befeb6bedbcd51a0
 #EXTINF:-1 group-title="HS港澳台直播",兵团五师双河影
 http://liveout.btzx.com.cn/62ds9e/6o77s4.m3u8?zxinjd
+#EXTINF:-1 group-title="HS港澳台直播",中华特产
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/zhtc/50/20251103/index.m3u8?msisdn=20261230080254f3754a1ca5434018a9a1cdbde296713e&mdspid=&spid=600697&netType=0&sid=5910022295&pid=2028597139&timestamp=20261230080254&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=959986618&ParentNodeID=-99&assertID=5910022295&client_ip=218.28.233.106&SecurityKey=20261230080254&promotionId=&mvid=5900006771&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=4fe66db3e83f55c9a5ec374d4598ea17
 #EXTINF:-1 group-title="HS港澳台直播",重温经典组播
 http://43.138.5.183:10001/rtp/225.1.8.39:8002
+#EXTINF:-1 group-title="HS港澳台直播",书画
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/ydcmxdm/50/20251225/index.m3u8?msisdn=202612300802510ab619c0c92445be9a8cd757a072fe5d&mdspid=&spid=600603&netType=0&sid=5910022524&pid=2028597139&timestamp=20261230080251&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=968663920&ParentNodeID=-99&assertID=5910022524&client_ip=218.28.233.106&SecurityKey=20261230080251&promotionId=&mvid=5900006894&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=77811f861b0f666c3197ae92a453b814
+#EXTINF:-1 group-title="HS港澳台直播",体坛名栏汇
+http://hlsztemgsplive.miguvideo.com:8080/wd_r3/cctv/titanminglan/600/index.m3u8?msisdn=202612301002443d6fd1fd90094bb1927e0f5e84d0fe10&mdspid=&spid=699004&netType=0&sid=5500315687&pid=2028597139&timestamp=20261230100244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=629943305&ParentNodeID=-99&assertID=5500315687&client_ip=218.28.233.106&SecurityKey=20261230100244&promotionId=&mvid=5101034219&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=3d76f7cb82e5cfbc3cd270b0b97f7bfc
+#EXTINF:-1 group-title="HS港澳台直播",南方影视
+http://hlsztemgsplive.miguvideo.com:8080/wd_r1/2018/nfmedia/nfys/1000/index.m3u8?msisdn=202612300802509515e029c76745ff98352adc21cc09ea&mdspid=&spid=699054&netType=0&sid=2206173738&pid=2028597139&timestamp=20261230080250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=614961829&ParentNodeID=-99&assertID=2206173738&client_ip=218.28.233.106&SecurityKey=20261230080250&promotionId=&mvid=2206173738&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=1f1f727d08b804edb4b0cb255c5eccc5
+#EXTINF:-1 group-title="HS港澳台直播",和美乡途轮播
+http://hlsztemgsplive.miguvideo.com:8080/migu/virtuallive2/5900002411/50/20210706/index.m3u8?msisdn=202612300802503765adf81f034c16849690bef1354c4f&mdspid=&spid=800033&netType=0&sid=5910019525&pid=2028597139&timestamp=20261230080250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=713591450&ParentNodeID=-99&assertID=5910019525&client_ip=218.28.233.106&SecurityKey=20261230080250&promotionId=&mvid=5900002421&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=8596cbce5a91bf5c52c421cfa40e16a7
+#EXTINF:-1 group-title="HS港澳台直播",建党105周年巡礼
+http://hlsztemgsplive.miguvideo.com:8080/migu/virtuallive2/5900002413/50/20210706/index.m3u8?msisdn=20261230080249c9c45fbf338045daab151e80f3f4a07d&mdspid=&spid=800033&netType=0&sid=5910019527&pid=2028597139&timestamp=20261230080249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=713600957&ParentNodeID=-99&assertID=5910019527&client_ip=218.28.233.106&SecurityKey=20261230080249&promotionId=&mvid=5900002443&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=eb05c70371e056266b08dd1b7fa908fc
+#EXTINF:-1 group-title="HS港澳台直播",新动力量创一流
+http://hlsztemgsplive.miguvideo.com:8080/migu/virtuallive2/5900002409/50/20210706/index.m3u8?msisdn=20261230080253eedffb9326c947ae860bc0f6925cd5f7&mdspid=&spid=800033&netType=0&sid=5910019523&pid=2028597139&timestamp=20261230080253&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=713589837&ParentNodeID=-99&assertID=5910019523&client_ip=218.28.233.106&SecurityKey=20261230080253&promotionId=&mvid=5900002419&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=7e55928e31c059cdd6b71af832b59bde
+#EXTINF:-1 group-title="HS港澳台直播",新片放映厅
+http://hlsztemgsplive.miguvideo.com:8080/wd-virtuallive5100030975-75/index.m3u8?msisdn=2026123008024912f563b61b1f407b88b7a42b060c0d79&mdspid=&spid=800033&netType=0&sid=5500035175&pid=2028597139&timestamp=20261230080249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=619495952&ParentNodeID=-99&assertID=5500035175&client_ip=218.28.233.106&SecurityKey=20261230080249&promotionId=&mvid=5100030975&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=cbdbb419b09e123d168ee4e496c59e69
+#EXTINF:-1 group-title="HS港澳台直播",最强综艺趴
+http://hlsztemgsplive.miguvideo.com:8080/wd_r3/cctv/zuiqiangzongyi/600/index.m3u8?msisdn=2026123008025395273cb405ef4beb82640796db67bc86&mdspid=&spid=699004&netType=0&sid=5500315654&pid=2028597139&timestamp=20261230080253&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=629942228&ParentNodeID=-99&assertID=5500315654&client_ip=218.28.233.106&SecurityKey=20261230080253&promotionId=&mvid=5101034202&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=437623a339c8e57e9e2c29bdef8a8f54
+#EXTINF:-1 group-title="HS港澳台直播",环球旅游
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/hqly/50/20250915/index.m3u8?msisdn=20261230080254d102c9080d904f3c9540d9281fae63c2&mdspid=&spid=600697&netType=0&sid=5910022200&pid=2028597139&timestamp=20261230080254&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=958475356&ParentNodeID=-99&assertID=5910022200&client_ip=218.28.233.106&SecurityKey=20261230080254&promotionId=&mvid=5900006723&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=24403fa555095d3e0cd47890ef8b617e
 #EXTINF:-1 group-title="HS港澳台直播",经典动画大集合
-http://hlsztemgsplive.miguvideo.com:8080/wd_r3/cctv/jingdiandonghua/600/index.m3u8?msisdn=20261229120254e5cd587a62eb403a964168c8c2a64561&mdspid=&spid=699004&netType=0&sid=5500315652&pid=2028597139&timestamp=20261229120254&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=629942219&ParentNodeID=-99&assertID=5500315652&client_ip=218.28.233.106&SecurityKey=20261229120254&promotionId=&mvid=5101034205&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=1b965025a0d4eb8bd6fd9e9a67e0c643
+http://hlsztemgsplive.miguvideo.com:8080/wd_r3/cctv/jingdiandonghua/600/index.m3u8?msisdn=20261230080253788459332556408eb7caa1cfe6c5863b&mdspid=&spid=699004&netType=0&sid=5500315652&pid=2028597139&timestamp=20261230080253&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=629942219&ParentNodeID=-99&assertID=5500315652&client_ip=218.28.233.106&SecurityKey=20261230080253&promotionId=&mvid=5101034205&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=fbcb29c3fda7b36aab48ff407bf3efcd
 #EXTINF:-1 group-title="HS港澳台直播",经典香港电影
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/virtuallive/5100180869/75/index.m3u8?msisdn=20261229100123c86ca21ba772436ea4f8d9aa12f2b20e&mdspid=&spid=800033&netType=0&sid=5500242089&pid=2028597139&timestamp=20261229100123&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=625703337&ParentNodeID=-99&assertID=5500242089&client_ip=218.28.233.106&SecurityKey=20261229100123&promotionId=&mvid=5100180869&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=1022111a8497437018e8c6e7a0388cdd
-#EXTINF:-1 group-title="HS港澳台直播",YanbianCineseComprehensiveChannel
-http://srs.iybtv.cn/video/YBTV11/index.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",BBCEarthCzechia
-http://88.212.15.29/live/test_bbc_eartch_hevc/playlist.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",ChannelOne+8
-http://188.113.190.13/1/video.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",News24
-http://maxotts.maxdigitaltv.com/x-media/C9/master.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",OromarTV
-http://45.224.97.181:9999/Oromar/index.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",Pontos
-https://rtmp.win:3842/live/recme1live.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",SenalDigitalTV
-https://soportedvb.click:3494/live/senaldigitaltvlive.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",TVAldeia
-http://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",TV8
-http://315e5a5d.ottrast.com/iptv/8KSD5KFDXA6H88/2454/index.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",TVRInternational
-http://tvr-international.lg.mncdn.com/tvrinternational/smil:tvrinternational.smil/playlist.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",ViasatNature
-http://315e5a5d.ottrast.com/iptv/8XFKA8883W9M5K/12084/index.m3u8
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/virtuallive/5100180869/75/index.m3u8?msisdn=20261230070701f64ebacaa0754cea97bd037fef8d7f8f&mdspid=&spid=800033&netType=0&sid=5500242089&pid=2028597139&timestamp=20261230070701&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=625703337&ParentNodeID=-99&assertID=5500242089&client_ip=218.28.233.106&SecurityKey=20261230070701&promotionId=&mvid=5100180869&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=48ce38504e127671b0cd976bd461e01b
+#EXTINF:-1 group-title="HS港澳台直播",财富天下
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cftx/50/20250804/index.m3u8?msisdn=20261230080247dd8a2234948240af9e321526d3b7c423&mdspid=&spid=600697&netType=0&sid=5910022193&pid=2028597139&timestamp=20261230080247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=956923159&ParentNodeID=-99&assertID=5910022193&client_ip=218.28.233.106&SecurityKey=20261230080247&promotionId=&mvid=5900006715&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=eae3028697056d261a294658120cb951
+#EXTINF:-1 group-title="HS港澳台直播",Channel5
+http://85.237.89.70:9590/uk-s/Channel-5/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",E4
+http://85.237.89.70:9590/uk-s/E4/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",More4
+http://94.130.33.171:8089/28/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",AXNBlackRomania
+http://315e5a5d.ottrast.com/iptv/MM4E93NGF5LADZ/6952/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",AXNWhite
+http://315e5a5d.ottrast.com/iptv/MM4E93NGF5LADZ/6950/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",BetterLifeNatureChannel
+http://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",BigTenNetwork
+http://23.237.104.106:8080/USA_BTN/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",ChefChampion
+http://rpn.bozztv.com/gusa/gusa-chefchampion/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",CornerstoneTV
+http://2-fss-1.themediacdn.com/pl_122/206280-3059514-1/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",FoxNewsChannel
+http://fox-foxnewsnow-samsungus.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",MTRSPT1
+https://amg02873-kravemedia-mtrspt1-samsungnz-k70ln.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-samsungnz/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",Placid
+http://toy.vcdn.fyi/placid/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",Univision
+http://200.115.120.1:8000/play/ca106/index.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",WWOR-DT1
 http://37c18028.akadatel.com/iptv/T6XNCP6L7LLKPD/1088/mpegts
+#EXTINF:-1 group-title="HS港澳台直播",12канал
+http://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",Channel5International
+http://178.134.1.158:8081/5channel/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",ChannelOne+8
+http://188.113.190.13/1/video.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",DenPobedy
+https://tchaikovsky.af-stream.com:991/s/xzztutfc/den-pobedy-hd/video.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",RTBalkan
+http://rt-srb.rttv.com/dvr/rtbalkan/playlist_4500Kb.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",RTDocumentary
+http://rt-rtd.rttv.com/dvr/rtdoc/playlist_4500Kb.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",StarFamily
+http://c0.cdn.trinity-tv.net/stream/zfmjgma9zn46fa797ez9fgkw7msh9mj4tppspg23gey6mmx5fqiy7ky3jqx4uhgsfsrd8r76si8ykb2anw9442g4qkq5fzpdvwdqf5te24ixu9zrx3aesm9fzt59q5y2s8qwgbqhvf6d3z5bjy3qb2t4.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",TVBRICSRussian
+http://rusbrics.mediacdn.ru/cdn/brics/russian/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",Tamyr
+http://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",Vremya
+https://tchaikovsky.af-stream.com:991/s/xzztutfc/vremya-hd/video.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",Zvezda
+http://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",Курай
+http://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",3
+http://live-us1.thaimomo.com/live-as/ch3hd-3/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",AMCEurope
+http://85.237.89.70:9590/uk-s/AMC-HD/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",AlWilayah
+http://nl.livekadeh.com/hls2/alwilayah_tv.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",AmericaParaguay
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/83.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",AratuOn
+http://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",AustralTV
+https://stmv3.voxtvhd.com.br/australtv/australtv/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",BBCEarthCzechia
+http://88.212.15.29/live/test_bbc_eartch_hevc/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",BBCOne
+http://94.130.33.171:8089/1/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",BBCThree
+http://85.237.89.70:9590/uk-s/BBC-Three-HD/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",BBCTwo
+http://85.237.89.70:9590/uk-s/BBC-Two-HD/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",BantenTV
+http://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",COCOTV
+http://edge.essastream.com/canalcocotv/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",CadenaA
+https://5fe2654d6127d.streamlock.net/cadenaa/videocadenaa/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",Canal55TelemoriscoTV
+http://canal.mediaserver.com.co/live/telemorisco.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",CanalE
+http://unlimited1-us.dps.live/perfiltv/perfiltv.smil/perfiltv/livestream2/chunks.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",CanalNets
+http://movil.ejeserver.com/live/nets.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",CanalRCN
+http://138.121.15.230:9002/RCN/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",CarasTV
+http://unlimited1-us.dps.live/carastv/carastv.smil/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",ChandelTV
+https://kali.vdopanel.com:3660/live/vj6jlam1rlive.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",CoolChannel
+https://live-iptv.cool-channel.com/cool/live-720P.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",DeUltimoMinutoTV
+https://soportedvb.click:3620/live/deultimominutomedialive.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",DisneyChannelLatinAmerica
+http://45.171.108.253:8888/DISNEY_CHANNEL/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",DopaChannel
+http://dopachannel.truegse.com/live/dopatv03.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",Esaie45Tele
+http://stream.berosat.live/hls/esaie45-tv/esaie45-tv.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",ExitosaTV
+http://187.102.210.46/EXITOSA/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",FMTV
+https://s2.tvdatta.com:3307/hybrid/play.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",GODTV
+https://d1msejlow1t3l4.cloudfront.net/211125/godtv/chunks.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",GSMyShop
+http://gstv-myshop.gsshop.com/myshop_hd/myshop_hd.stream/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",GyöngyösTV
+https://cloudfront41.lexanetwork.com:1344/relay02/livestream005.sdp/playlist.m3u8?key=hkNHP
+#EXTINF:-1 group-title="HS港澳台直播",Hell'sKitchenGermany
+http://hellskitchengermany-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",HolvoetTV
+http://unlimited1-us.dps.live/holvoettv/holvoettv.smil/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",KTVBangla
+https://server.livelegitpro.in:9899/tribetv/tribetv/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",KiKA
+https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",LatinaClasicos
+http://45.171.108.253:8888/LATINA/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",MCITelevision
+http://video.ejeserver.com/live/mcitelevision.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",MQTV
+http://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",Manavision
+http://play.once.net.ec/play/Ily2oYdd3E1fi9wK2zORoRovFU9P5xM0g3CNVK2MT0M/.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",MasterchefUK
+https://d1nn4ic5ci0eid.cloudfront.net/MasterchefUKPoweredbyBanijay_GB.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",MontecristiDigital8
+https://soportedvb.click:3400/live/montecristitvlive.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",MuzTVUzbekistan
+https://stream8.cinerama.uz/1063/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",NuestraTeleInternacional
+http://170.238.200.199:80/nuestra-tele/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",OromarTV
+http://45.224.97.181:9999/Oromar/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",PiuraTV
+http://live-evg7.tv360.bitel.com.pe/bitel/piuratvSRT/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",PolsatSportPremium1
+http://88b9da48.kazmazpaz.ru/iptv/XVU58NBPX2LUMP/7304/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",PolsatSportPremium2
+http://88b9da48.kazmazpaz.ru/iptv/XVU58NBPX2LUMP/7305/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",Pontos
+https://rtmp.win:3842/live/recme1live.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",PromarTV
+http://vcp1.myplaytv.com:1935/promar/promar/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",PublicMovies
+http://mumt04.tangotv.in/m18aqlK4PUBLICMOVIES/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",RBATV
+http://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",RTVWesterwolde
+http://media.rtvwesterwolde.nl/hls/live/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",RaveTV
+http://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_039/Stream/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",RedeTV!Mais
+http://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",RozanaSpokesman
+http://live1.ottlive.co.in/spokesman/spokesman/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",SelvaTV
+https://live-evg7.tv360.bitel.com.pe/bitel/selvatv/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",StingrayPopMexicano80s
+https://lotus.stingray.com/manifest/ose-218ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",StrawberryShortcake
+https://d10c3fwb9yju0h.cloudfront.net/master.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",TVBRICSEnglish
+http://engbrics.mediacdn.ru/cdn/brics/english/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",TVBRICSSpanish
+http://espbrics.mediacdn.ru/cdn/brics/spanish/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",TV8
+http://315e5a5d.ottrast.com/iptv/8KSD5KFDXA6H88/2454/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",TVG2
+http://crtvg-tvg2.flumotion.cloud/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",TVP3Warszawa
+http://88b9da48.kazmazpaz.ru/iptv/XVU58NBPX2LUMP/7284/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",TVRFolclor
+http://tvr-folclor.lg.mncdn.com/tvrfolclor/smil:tvrfolclor.smil/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",TVRInfo
+http://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",TVRInternational
+http://tvr-international.lg.mncdn.com/tvrinternational/smil:tvrinternational.smil/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",TamilJanam
+http://mumt01.tangotv.in/O5aw8Zn3JANAMTVTAMIL/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",TelecolorYurimaguas
+http://live.obslivestream.com/telecolormux/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",TelefeInternacional
+http://190.108.83.69:8000/play/a08l/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",Telequince
+https://video.hostingcaaguazu.com:19360/telequince/telequince.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",TelevisiondelEste
+http://edge.essastream.com/televisiondeleste/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",Tevesur
+http://live-evg11.tv360.bitel.com.pe/bitel/tevesurSRT/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",TigoSports+
+http://45.170.130.224:8000/play/a04i/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",UFC
+http://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",VCOnline
+https://panel.tvstream.cl:1936/8024/8024/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",VasanthTV
+http://mumt04.tangotv.in/m18aqlK4VASANTHTV/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",VatiLaoTV
+http://livefta.malimarcdn.com/ftaedge00/vatilaotv.stream/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",VelayatTV
+http://nl.livekadeh.com/hls2/velayattv.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",ViasatExplore
+http://315e5a5d.ottrast.com/iptv/8XFKA8883W9M5K/12085/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",ViasatNature
+http://315e5a5d.ottrast.com/iptv/8XFKA8883W9M5K/12084/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",VisionNDV
+https://soportedvb.click:3891/live/visionndvlive.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",VivoTV
+https://5eaccbab48461.streamlock.net:1936/8264/8264/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",WECN
+https://59825a54e4454.streamlock.net:8443/pastorairisn394/pastorairisn394/chunklist_w239411719.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",Waterbear
+http://waterbear-waterbear-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",ZO!34
+https://video.uitzending.tv:19360/zo34/zo34.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",eldo.TV
+http://stream.eldo.lu/data/live/tele/eldotv/1080p.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",kabeleins
+https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",ĐàNẵngTV2
+http://live.mediatech.vn/live/2859145290d0d7947ef88b6240123b62474/chunklist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",ĐắkLắkTV
+http://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/chunklist.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",宝盒没宝
 https://gitee.com/baohe2025/bh/raw/master/bh.mp4
 #EXTINF:-1 group-title="HS港澳台直播",南宁影视娱乐
 https://hls.nntv.cn/nnlive/NNTV_VOD_A.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",CCTV4中文国际
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",CCTV4中文国际
+http://45.192.97.170:8880/play/265870.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",CCTV4中文国际
+http://122.136.195.178:8085/hls/4/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",CCTV4中文国际
+http://8.134.101.151/cctvnews.php?id=cctv4
+#EXTINF:-1 group-title="HS港澳台直播",CCTV4中文国际
+http://219.147.245.238:25480/newlive/live/hls/4/live.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",CCTV4中文国际
+http://221.14.142.118:9003/hls/4/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",CCTV4中文国际
+http://120.70.60.179:9901/tsfile/live/1012_1.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",CGTN
 http://8.134.101.151/cgtn
 #EXTINF:-1 group-title="HS港澳台直播",CGTN
@@ -1745,610 +2051,614 @@ http://39.165.39.49:85/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
 http://221.14.142.118:9003/hls/16/index.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",CGTN
 http://39.165.39.49:19901/tsfile/live/1011_1.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",书法
-http://14.145.187.72:4022/rtp/239.77.1.115:5146
-#EXTINF:-1 group-title="HS港澳台直播",广东卫视4K超
-http://14.145.187.72:4022/rtp/239.77.0.66:5146
-#EXTINF:-1 group-title="HS港澳台直播",NowSports精选
-https://iptv.yang-1989.xyz/hk/qj7vdb.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",小虎牙-pTSEbHriOn
-https://mursor.ottiptv.cc/huya/23863796
-#EXTINF:-1 group-title="HS港澳台直播",顺义广播
-http://8.138.7.223/so/tool/live/20261108081654_00011.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",河北少儿
-http://8.138.7.223/so/tool/live/20261205082215_00008.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",CGTN
+http://14.145.187.72:4022/rtp/239.77.0.199:5146
+#EXTINF:-1 group-title="HS港澳台直播",经典香港电影
+http://www.ikerobot.com:1234/625703337
+#EXTINF:-1 group-title="HS港澳台直播",澳视澳门
+https://iptv.yang-1989.xyz/hk/z6cbka.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",ATX
+http://167.88.62.43:64001/0.ts
+#EXTINF:-1 group-title="HS港澳台直播",北京大妈有话说er
+https://mursor.ottiptv.cc/douyu/9440530
+#EXTINF:-1 group-title="HS港澳台直播",北京大妈有话说er
+https://lunbo.ottiptv.cc/douyu/9440530
 #EXTINF:-1 group-title="HS港澳台直播",晋城新闻综合
 http://8.138.7.223/so/tool/live/20261205081408_00030.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",包头
-http://8.138.7.223/so/tool/live/20261205081408_00007.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",运城1
+http://8.138.7.223/so/tool/live/20261205082325_00002.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",商都
 http://39.165.39.49:85/tsfile/live/1125_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="HS港澳台直播",阿拉善
 http://8.138.7.223/so/tool/live/20261205081408_00017.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",吉林长春综合
+http://8.138.7.223/so/tool/live/20261104220500_00007.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",四平青年喋血曼谷
+https://mursor.ottiptv.cc/yy/1382749950
+#EXTINF:-1 group-title="HS港澳台直播",四平青年喋血曼谷
+https://lunbo.ottiptv.cc/yy/1382749950
 #EXTINF:-1 group-title="HS港澳台直播",辽源新闻综合
 http://8.138.7.223/so/tool/live/20261205081826_00024.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",长春文旅体育
 http://8.134.101.151/ccwt
-#EXTINF:-1 group-title="HS港澳台直播",向阳花
-https://mursor.ottiptv.cc/huya/11602069
-#EXTINF:-1 group-title="HS港澳台直播",向阳花
-https://lunbo.ottiptv.cc/huya/11602069
-#EXTINF:-1 group-title="HS港澳台直播",黑龙江公共
-http://112.99.193.34:9901/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="HS港澳台直播",龙视超级笑匠
-https://mursor.ottiptv.cc/douyu/9375450
-#EXTINF:-1 group-title="HS港澳台直播",龙视超级笑匠
-https://lunbo.ottiptv.cc/douyu/9375450
+#EXTINF:-1 group-title="HS港澳台直播",龙视本山快乐营
+https://mursor.ottiptv.cc/douyu/9374865
+#EXTINF:-1 group-title="HS港澳台直播",龙视本山快乐营
+https://lunbo.ottiptv.cc/douyu/9374865
+#EXTINF:-1 group-title="HS港澳台直播",财富天下
+http://www.ikerobot.com:1234/956923159
+#EXTINF:-1 group-title="HS港澳台直播",宿迁新闻综合
+http://www.ikerobot.com:1234/639731832
+#EXTINF:-1 group-title="HS港澳台直播",江苏国际
+http://www.ikerobot.com:1234/626064674
+#EXTINF:-1 group-title="HS港澳台直播",江苏城市
+http://www.ikerobot.com:1234/626064714
 #EXTINF:-1 group-title="HS港澳台直播",江苏影视
 http://8.138.7.223/so/tool/live/20261205081440_00013.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",江苏影视
-http://www.ikerobot.com:1234/626064697
+#EXTINF:-1 group-title="HS港澳台直播",江苏综艺
+http://8.134.101.151/jszy
+#EXTINF:-1 group-title="HS港澳台直播",江苏综艺
+http://www.ikerobot.com:1234/626065193
 #EXTINF:-1 group-title="HS港澳台直播",临平新闻
 http://8.138.7.223/so/tool/live/20261107125831_00002.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",湖州新闻综合
-http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865&fbl=
 #EXTINF:-1 group-title="HS港澳台直播",亳州综合
 http://8.138.7.223/so/tool/live/20261108073036_00001.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",寿县综合
-https://wyflv.ahwanyun.cn/shouxian/0708.m3u8?auth_key=6001783561970-0-0-3bc84305fef9ef64f315cbfb4dbab88a
+#EXTINF:-1 group-title="HS港澳台直播",安徽亳州蒙城新闻
+http://8.134.101.151/hzmcxw
 #EXTINF:-1 group-title="HS港澳台直播",淮北经济生活
 http://8.138.7.223/so/tool/live/20261108072708_00003.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",蚌埠固镇影视
-http://8.138.7.223/so/tool/live/20261108081654_00001.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",宁德新闻综合
+http://8.138.7.223/so/tool/live/20261205081826_00013.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",江西赣州经济生活
+http://8.138.7.223/so/tool/live/20261104220500_00019.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",江西赣州龙南新闻
+http://8.138.7.223/so/tool/live/20261104220500_00017.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",河南公共
+http://103.38.82.178:5006/hntv-151
 #EXTINF:-1 group-title="HS港澳台直播",河南法治
 http://221.14.142.118:9003/hls/20/index.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",驻马店科教
+http://8.138.7.223/so/tool/live/20261104220500_00013.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",咸丰综合
 http://103.38.82.178:5006/relay/gdy-3567-3179.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",佛山南海
-http://14.155.185.202:8888/rtp/239.253.43.54:5146
-#EXTINF:-1 group-title="HS港澳台直播",广东公共
-http://120.198.95.220:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 group-title="HS港澳台直播",湖南爱晚
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4NTk5NjA0JnV1aWQ9MmJlNjg3NGQ1NmNhNGNlYWFiYTJkNjJiMTdkY2IzMzImcz02YmQ0N2Q3NWNkMWYxMjVkNWE1NzZlMjVmYjhiMGZlYyZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
+#EXTINF:-1 group-title="HS港澳台直播",中山综合
+http://14.145.187.72:4022/rtp/239.77.0.185:5146
+#EXTINF:-1 group-title="HS港澳台直播",佛山顺德
+http://14.145.187.72:4022/rtp/239.253.43.55:5146
 #EXTINF:-1 group-title="HS港澳台直播",广州南国都市
 http://8.138.7.223/so/tool/live/20261205081917_00005.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",梅州综合
 http://8.138.7.223/so/tool/live/20261106163400_00001.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",海南自贸
-http://hainan.lbds.us.ci/?id=1
-#EXTINF:-1 group-title="HS港澳台直播",南溪融媒
-http://8.134.101.151/mxrm
+#EXTINF:-1 group-title="HS港澳台直播",广西国际
+http://8.138.7.223/so/tool/live/20261205081917_00022.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",四川阿坝金川
 http://8.138.7.223/so/tool/live/20261107125831_00012.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",达州新闻综合
+http://8.138.7.223/so/tool/live/20261205082137_00027.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",贵阳新闻综合
 http://8.138.7.223/so/tool/live/20261205081917_00017.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",甘肃白银综合
-http://8.138.7.223/so/tool/live/20261111220552_00002.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",甘肃文化影视
+http://8.138.7.223/so/tool/live/20261108220615_00002.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",甘肃科教
 http://8.138.7.223/so/tool/live/20261205082215_00019.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",TurkmenistanSport
-http://217.174.225.146/hls/ch004_720/index.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",WOF1
-https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-mainstreammediafreesportsintl-rakuten/CDN/master.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",四海钓鱼
-http://www.ikerobot.com:1234/637444975
 #EXTINF:-1 group-title="HS港澳台直播",湖南快乐垂钓
 http://39.165.39.49:85/tsfile/live/1115_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="HS港澳台直播",湖南快乐垂钓
 http://39.165.39.49:19901/tsfile/live/1115_1.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",百视通体育直播室6
-http://14.145.187.72:4022/rtp/239.253.43.118:5146
-#EXTINF:-1 group-title="HS港澳台直播",足球专场
-https://huyazhibo.de5.net/?id=19197411
-#EXTINF:-1 group-title="HS港澳台直播",女汉子说电影
-https://mursor.ottiptv.cc/douyu/9395966
-#EXTINF:-1 group-title="HS港澳台直播",女汉子说电影
-https://lunbo.ottiptv.cc/douyu/9395966
-#EXTINF:-1 group-title="HS港澳台直播",IPTV相声小品
-http://125.94.180.48:8686/rtp/239.77.0.100:5146
+#EXTINF:-1 group-title="HS港澳台直播",小丽说电影
+https://mursor.ottiptv.cc/douyu/9368016
+#EXTINF:-1 group-title="HS港澳台直播",小丽说电影
+https://lunbo.ottiptv.cc/douyu/9368016
 #EXTINF:-1 group-title="HS港澳台直播",河南电视剧
 http://221.14.142.118:9003/hls/21/index.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",都市剧场
-http://107.150.60.122/live/dsjchd.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",都市剧场
-http://38.75.136.137:98/gslb/dsdqbv/dsjchd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="HS港澳台直播",飞燕剧场
-https://mursor.ottiptv.cc/huya/30705109
-#EXTINF:-1 group-title="HS港澳台直播",飞燕剧场
-https://lunbo.ottiptv.cc/huya/30705109
-#EXTINF:-1 group-title="HS港澳台直播",黄大妮-电视剧
-https://mursor.ottiptv.cc/yy/1354930904
-#EXTINF:-1 group-title="HS港澳台直播",黄大妮-电视剧
-https://lunbo.ottiptv.cc/yy/1354930904
+#EXTINF:-1 group-title="HS港澳台直播",笑看风云
+https://huyazhibo.de5.net/?id=29465858
+#EXTINF:-1 group-title="HS港澳台直播",28岁电影
+https://mursor.ottiptv.cc/douyu/8884164
+#EXTINF:-1 group-title="HS港澳台直播",28岁电影
+https://lunbo.ottiptv.cc/douyu/8884164
 #EXTINF:-1 group-title="HS港澳台直播",IPTV经典电影
-http://14.155.185.202:8888/rtp/239.77.1.89:5146
-#EXTINF:-1 group-title="HS港澳台直播",Michael说大片
-https://mursor.ottiptv.cc/douyu/8841881
-#EXTINF:-1 group-title="HS港澳台直播",Michael说大片
-https://lunbo.ottiptv.cc/douyu/8841881
-#EXTINF:-1 group-title="HS港澳台直播",喜剧电影放映厅
-https://mursor.ottiptv.cc/huya/11602031
-#EXTINF:-1 group-title="HS港澳台直播",喜剧电影放映厅
-https://lunbo.ottiptv.cc/huya/11602031
-#EXTINF:-1 group-title="HS港澳台直播",国外高分大片
-https://mursor.ottiptv.cc/yy/1382736867
-#EXTINF:-1 group-title="HS港澳台直播",国外高分大片
-https://lunbo.ottiptv.cc/yy/1382736867
-#EXTINF:-1 group-title="HS港澳台直播",大聪明和魏乐乐影院
-https://mursor.ottiptv.cc/huya/23304691
-#EXTINF:-1 group-title="HS港澳台直播",大聪明和魏乐乐影院
-https://lunbo.ottiptv.cc/huya/23304691
-#EXTINF:-1 group-title="HS港澳台直播",末日系列-外国电影合集
-https://mursor.ottiptv.cc/yy/1354889019
-#EXTINF:-1 group-title="HS港澳台直播",末日系列-外国电影合集
-https://lunbo.ottiptv.cc/yy/1354889019
-#EXTINF:-1 group-title="HS港澳台直播",淘电影
-http://106.120.39.118:4022/rtp/225.1.8.38:8002
-#EXTINF:-1 group-title="HS港澳台直播",电影_宇宙
-http://8.155.43.98:35455/huya/11342428
+http://183.23.164.155:4022/rtp/239.77.1.89:5146
+#EXTINF:-1 group-title="HS港澳台直播",冒险片系列
+https://huyazhibo.de5.net/?id=21059566
+#EXTINF:-1 group-title="HS港澳台直播",动作片系列
+https://huyazhibo.de5.net/?id=10871113
+#EXTINF:-1 group-title="HS港澳台直播",小儛电影嘚啵嘚
+https://mursor.ottiptv.cc/douyu/8362978
+#EXTINF:-1 group-title="HS港澳台直播",小儛电影嘚啵嘚
+https://lunbo.ottiptv.cc/douyu/8362978
+#EXTINF:-1 group-title="HS港澳台直播",小涛讲电影V
+https://mursor.ottiptv.cc/douyu/8415464
+#EXTINF:-1 group-title="HS港澳台直播",斯坦森专场
+https://huyazhibo.de5.net/?id=21059588
+#EXTINF:-1 group-title="HS港澳台直播",武侠电影放映厅
+https://mursor.ottiptv.cc/huya/29982611
+#EXTINF:-1 group-title="HS港澳台直播",武侠电影放映厅
+https://lunbo.ottiptv.cc/huya/29982611
 #EXTINF:-1 group-title="HS港澳台直播",电影_港片
 http://8.155.43.98:35455/huya/11602043
 #EXTINF:-1 group-title="HS港澳台直播",电影_王晶
 http://1.14.124.206:35455/huya/11602058
-#EXTINF:-1 group-title="HS港澳台直播",电影刘油果
-https://mursor.ottiptv.cc/douyu/3985805
-#EXTINF:-1 group-title="HS港澳台直播",电影刘油果
-https://lunbo.ottiptv.cc/douyu/3985805
-#EXTINF:-1 group-title="HS港澳台直播",电影吐槽汇
-https://mursor.ottiptv.cc/douyu/9447668
-#EXTINF:-1 group-title="HS港澳台直播",电影吐槽汇
-https://lunbo.ottiptv.cc/douyu/9447668
-#EXTINF:-1 group-title="HS港澳台直播",盗墓片系列
-https://huyazhibo.de5.net/?id=11601981
-#EXTINF:-1 group-title="HS港澳台直播",贰哥电影
-https://mursor.ottiptv.cc/douyu/9338867
-#EXTINF:-1 group-title="HS港澳台直播",贰哥电影
-https://lunbo.ottiptv.cc/douyu/9338867
-#EXTINF:-1 group-title="HS港澳台直播",贺岁片系列
-https://huyazhibo.de5.net/?id=11601986
-#EXTINF:-1 group-title="HS港澳台直播",黄渤专场
-https://huyazhibo.de5.net/?id=11352876
+#EXTINF:-1 group-title="HS港澳台直播",CHC-动作电影
+http://27.223.9.202:4001/rtp/239.253.254.153:8000
 #EXTINF:-1 group-title="HS港澳台直播",CHC-影迷电影
 http://27.223.9.202:4001/rtp/239.253.254.154:8000
-#EXTINF:-1 group-title="HS港澳台直播",17号说动漫
-https://mursor.ottiptv.cc/douyu/9822277
-#EXTINF:-1 group-title="HS港澳台直播",17号说动漫
-https://lunbo.ottiptv.cc/douyu/9822277
-#EXTINF:-1 group-title="HS港澳台直播",一人之下
-https://huyazhibo.de5.net/?id=31292911
-#EXTINF:-1 group-title="HS港澳台直播",圈踢动漫
-https://mursor.ottiptv.cc/douyu/1952680
-#EXTINF:-1 group-title="HS港澳台直播",圈踢动漫
-https://lunbo.ottiptv.cc/douyu/1952680
-#EXTINF:-1 group-title="HS港澳台直播",虫师
-https://huyazhibo.de5.net/?id=21241791
-#EXTINF:-1 group-title="HS港澳台直播",放松轻音乐
-https://mursor.ottiptv.cc/huya/21241813
-#EXTINF:-1 group-title="HS港澳台直播",放松轻音乐
-https://lunbo.ottiptv.cc/huya/21241813
+#EXTINF:-1 group-title="HS港澳台直播",厨神小当家
+https://huyazhibo.de5.net/?id=24257300
+#EXTINF:-1 group-title="HS港澳台直播",熊猫2
+http://www.ikerobot.com:1234/608933640
+#EXTINF:-1 group-title="HS港澳台直播",熊猫5
+http://www.ikerobot.com:1234/608935104
+#EXTINF:-1 group-title="HS港澳台直播",斗鱼恐怖游戏合集
+https://mursor.ottiptv.cc/douyu/10401481
+#EXTINF:-1 group-title="HS港澳台直播",斗鱼恐怖游戏合集
+https://lunbo.ottiptv.cc/douyu/10401481
 #EXTINF:-1 group-title="HS港澳台直播",权志龙精选19首(1小时)
 https://tymov2.a.kwimgs.com/upic/2024/01/06/03/BMjAyNDAxMDYwMzM5NTZfNDQzMTI2Mjg0XzEyMTQzNzg5NTQzNl8yXzM=_b_Ba6909c68ab1c5217276621ad0a94c3ab.mp4
 #EXTINF:-1 group-title="HS港澳台直播",谭咏麟精选124首
 https://tymov2.a.kwimgs.com/upic/2025/06/12/20/BMjAyNTA2MTIyMDIzMzlfNDQzMTI2Mjg0XzE2NjY1MDYzNDc1OF8yXzM=_b_B0bd6ebd8a66377f39dec750ce771810a.mp4
-#EXTINF:-1 group-title="HS港澳台直播",黎明精选117首(8小时)
-https://tymov2.a.kwimgs.com/upic/2026/04/23/05/BMjAyNjA0MjMwNTExMzFfNDQzMTI2Mjg0XzE5Mzg0OTkzMzEwMF8yXzM=_b_Bad1fcf6e0ecc5709c93bf60638c65454.mp4
-#EXTINF:-1 group-title="HS港澳台直播",Melo的健身课堂
-https://mursor.ottiptv.cc/douyu/9306609
-#EXTINF:-1 group-title="HS港澳台直播",Melo的健身课堂
-https://lunbo.ottiptv.cc/douyu/9306609
 #EXTINF:-1 group-title="HS港澳台直播",乐游
 http://39.165.39.49:19901/tsfile/live/1126_1.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",乐游
 http://39.165.39.49:85/tsfile/live/1126_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="HS港澳台直播",BravoVault
+https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/61a276d1-8291-4018-aba2-146304f96043/4.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",SABAWorldPromo
 http://162.212.178.70:4542/bysid/819
-#EXTINF:-1 group-title="HS港澳台直播",TOKYOMXチャンネル(情报／ワイドショー)
-https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/972b41fe8a694e51a874f3693d55031f/index.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",日本新闻
-http://167.88.62.43:64002/0.ts
-#EXTINF:-1 group-title="HS港澳台直播",DLTV13
-https://cdn-live.dltv.ac.th/smil:origin03-dltv-13-adaptive.smil/chunklist_b3128000_slth.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",HTSPOR
-https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/ht-spor/ht-spor_1080p.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",BMSTV
-https://5bf7b725107e5.streamlock.net/bmstv/bmstv/chunklist_w1452035610.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",INCRadio
-https://stream-243529.castr.net/6842a712b68c56f675d988f1/live_b60a96e056fc11f084c05f5d0649296b/tracks-v2a1/rewind-1800.ts.m3u8
-#EXTINF:-1 group-title="HS港澳台直播",极限挑战
-https://huyazhibo.de5.net/?id=23352563
-#EXTINF:-1 group-title="HS港澳台直播",iHOT爱综艺
-http://125.94.180.48:8686/rtp/239.77.0.107:5146
+#EXTINF:-1 group-title="HS港澳台直播",SABAWorldPromo
+http://162.212.178.70:4542/bysid/1522
+#EXTINF:-1 group-title="HS港澳台直播",KUWAITTV1(Delay7/8h)
+http://162.212.178.70:4842/bysid/815
+#EXTINF:-1 group-title="HS港澳台直播",OhMuangLaoTV
+https://livefta.malimarcdn.com/ftaedge00/ohmuanglao.stream/chunklist.m3u8
+#EXTINF:-1 group-title="HS港澳台直播",手游/CF专场
+https://huyazhibo.de5.net/?id=660102
+#EXTINF:-1 group-title="HS港澳台直播",越氏酥麻1
+https://huyazhibo.de5.net/?id=30764822
 #EXTINF:-1 group-title="HS港澳台直播",IPTV2
-http://14.155.185.202:8888/rtp/239.77.1.8:5146
-#EXTINF:-1 group-title="HS港澳台直播",DrummerSubin
-https://mursor.ottiptv.cc/huya/21241800
-#EXTINF:-1 group-title="HS港澳台直播",DrummerSubin
-https://lunbo.ottiptv.cc/huya/21241800
-#EXTINF:-1 group-title="HS港澳台直播",JhZj丶天明
-https://mursor.ottiptv.cc/douyu/1006179
-#EXTINF:-1 group-title="HS港澳台直播",JhZj丶天明
-https://lunbo.ottiptv.cc/douyu/1006179
-#EXTINF:-1 group-title="HS港澳台直播",SMG最强大脑
-https://mursor.ottiptv.cc/huya/11352914
-#EXTINF:-1 group-title="HS港澳台直播",SMG最强大脑
-https://lunbo.ottiptv.cc/huya/11352914
-#EXTINF:-1 group-title="HS港澳台直播",xiaoxiao1004
-https://mursor.ottiptv.cc/douyu/2569874
-#EXTINF:-1 group-title="HS港澳台直播",xiaoxiao1004
-https://lunbo.ottiptv.cc/douyu/2569874
-#EXTINF:-1 group-title="HS港澳台直播",云华新知
-https://mursor.ottiptv.cc/huya/20969129
-#EXTINF:-1 group-title="HS港澳台直播",云华新知
-https://lunbo.ottiptv.cc/huya/20969129
-#EXTINF:-1 group-title="HS港澳台直播",凤洋村贾克斯
-https://mursor.ottiptv.cc/huya/29982661
-#EXTINF:-1 group-title="HS港澳台直播",凤洋村贾克斯
-https://lunbo.ottiptv.cc/huya/29982661
-#EXTINF:-1 group-title="HS港澳台直播",动作片天花板
-https://mursor.ottiptv.cc/huya/23865152
-#EXTINF:-1 group-title="HS港澳台直播",动作片天花板
-https://lunbo.ottiptv.cc/huya/23865152
-#EXTINF:-1 group-title="HS港澳台直播",卓卓脑婆
-https://mursor.ottiptv.cc/huya/27564478
-#EXTINF:-1 group-title="HS港澳台直播",卓卓脑婆
-https://lunbo.ottiptv.cc/huya/27564478
-#EXTINF:-1 group-title="HS港澳台直播",叉烧饭走饭
-https://mursor.ottiptv.cc/huya/29465848
-#EXTINF:-1 group-title="HS港澳台直播",叉烧饭走饭
-https://lunbo.ottiptv.cc/huya/29465848
-#EXTINF:-1 group-title="HS港澳台直播",吕梓昂
-https://mursor.ottiptv.cc/huya/30080248
-#EXTINF:-1 group-title="HS港澳台直播",吕梓昂
-https://lunbo.ottiptv.cc/huya/30080248
+http://14.145.187.72:4022/rtp/239.77.1.8:5146
+#EXTINF:-1 group-title="HS港澳台直播",AAPLEDOG
+https://mursor.ottiptv.cc/douyu/5133586
+#EXTINF:-1 group-title="HS港澳台直播",AAPLEDOG
+https://lunbo.ottiptv.cc/douyu/5133586
+#EXTINF:-1 group-title="HS港澳台直播",HitFM
+https://mursor.ottiptv.cc/huya/21610797
+#EXTINF:-1 group-title="HS港澳台直播",一起看短剧
+https://mursor.ottiptv.cc/huya/11352887
+#EXTINF:-1 group-title="HS港澳台直播",一起看短剧
+https://lunbo.ottiptv.cc/huya/11352887
+#EXTINF:-1 group-title="HS港澳台直播",仰望星空慢直播
+https://mursor.ottiptv.cc/huya/29465892
+#EXTINF:-1 group-title="HS港澳台直播",仰望星空慢直播
+https://lunbo.ottiptv.cc/huya/29465892
+#EXTINF:-1 group-title="HS港澳台直播",使臣响画轮
+https://mursor.ottiptv.cc/huya/29465873
+#EXTINF:-1 group-title="HS港澳台直播",使臣响画轮
+https://lunbo.ottiptv.cc/huya/29465873
+#EXTINF:-1 group-title="HS港澳台直播",合班阿离
+https://mursor.ottiptv.cc/huya/26355792
+#EXTINF:-1 group-title="HS港澳台直播",合班阿离
+https://lunbo.ottiptv.cc/huya/26355792
 #EXTINF:-1 group-title="HS港澳台直播",周星星梦里的朱茵
 https://mursor.ottiptv.cc/huya/21059587
 #EXTINF:-1 group-title="HS港澳台直播",周星星梦里的朱茵
 https://lunbo.ottiptv.cc/huya/21059587
-#EXTINF:-1 group-title="HS港澳台直播",唐唐科普
-https://mursor.ottiptv.cc/huya/20985846
-#EXTINF:-1 group-title="HS港澳台直播",唐唐科普
-https://lunbo.ottiptv.cc/huya/20985846
-#EXTINF:-1 group-title="HS港澳台直播",小毅主播K
-https://mursor.ottiptv.cc/douyu/12851401
-#EXTINF:-1 group-title="HS港澳台直播",小毅主播K
-https://lunbo.ottiptv.cc/douyu/12851401
-#EXTINF:-1 group-title="HS港澳台直播",小饭事件簿
-https://mursor.ottiptv.cc/huya/20985830
-#EXTINF:-1 group-title="HS港澳台直播",小饭事件簿
-https://lunbo.ottiptv.cc/huya/20985830
+#EXTINF:-1 group-title="HS港澳台直播",哥哥永恒
+https://mursor.ottiptv.cc/huya/21241769
+#EXTINF:-1 group-title="HS港澳台直播",哥哥永恒
+https://lunbo.ottiptv.cc/huya/21241769
+#EXTINF:-1 group-title="HS港澳台直播",大根公子
+https://mursor.ottiptv.cc/huya/23865186
+#EXTINF:-1 group-title="HS港澳台直播",奇遇公主
+https://mursor.ottiptv.cc/huya/30080156
+#EXTINF:-1 group-title="HS港澳台直播",奇遇公主
+https://lunbo.ottiptv.cc/huya/30080156
+#EXTINF:-1 group-title="HS港澳台直播",小怪兽、
+https://mursor.ottiptv.cc/huya/11602044
+#EXTINF:-1 group-title="HS港澳台直播",小怪兽、
+https://lunbo.ottiptv.cc/huya/11602044
+#EXTINF:-1 group-title="HS港澳台直播",小猪猪
+https://mursor.ottiptv.cc/huya/11342416
+#EXTINF:-1 group-title="HS港澳台直播",小猪猪
+https://lunbo.ottiptv.cc/huya/11342416
 #EXTINF:-1 group-title="HS港澳台直播",尹地仇
 https://mursor.ottiptv.cc/huya/21059567
 #EXTINF:-1 group-title="HS港澳台直播",尹地仇
 https://lunbo.ottiptv.cc/huya/21059567
-#EXTINF:-1 group-title="HS港澳台直播",开心喷火龙
-https://mursor.ottiptv.cc/huya/23865148
-#EXTINF:-1 group-title="HS港澳台直播",开心喷火龙
-https://lunbo.ottiptv.cc/huya/23865148
-#EXTINF:-1 group-title="HS港澳台直播",成龙历险纪
-https://mursor.ottiptv.cc/douyu/2287949
-#EXTINF:-1 group-title="HS港澳台直播",成龙历险纪
-https://lunbo.ottiptv.cc/douyu/2287949
-#EXTINF:-1 group-title="HS港澳台直播",档案事件簿
-https://mursor.ottiptv.cc/huya/20985834
-#EXTINF:-1 group-title="HS港澳台直播",档案事件簿
-https://lunbo.ottiptv.cc/huya/20985834
-#EXTINF:-1 group-title="HS港澳台直播",渡川
-https://lunbo.ottiptv.cc/huya/20969095
-#EXTINF:-1 group-title="HS港澳台直播",港剧日记
-https://mursor.ottiptv.cc/huya/23903130
-#EXTINF:-1 group-title="HS港澳台直播",港剧日记
-https://lunbo.ottiptv.cc/huya/23903130
-#EXTINF:-1 group-title="HS港澳台直播",港剧课代表
-https://mursor.ottiptv.cc/huya/23863895
-#EXTINF:-1 group-title="HS港澳台直播",热爱旅行的仙女
-https://mursor.ottiptv.cc/huya/20985837
-#EXTINF:-1 group-title="HS港澳台直播",热爱旅行的仙女
-https://lunbo.ottiptv.cc/huya/20985837
-#EXTINF:-1 group-title="HS港澳台直播",熬夜看球帝
-https://mursor.ottiptv.cc/huya/29465877
-#EXTINF:-1 group-title="HS港澳台直播",熬夜看球帝
-https://lunbo.ottiptv.cc/huya/29465877
-#EXTINF:-1 group-title="HS港澳台直播",牙缝多了根青菜
-https://mursor.ottiptv.cc/huya/11352877
-#EXTINF:-1 group-title="HS港澳台直播",牙缝多了根青菜
-https://lunbo.ottiptv.cc/huya/11352877
-#EXTINF:-1 group-title="HS港澳台直播",男神歌者
-https://mursor.ottiptv.cc/huya/21241782
-#EXTINF:-1 group-title="HS港澳台直播",男神歌者
-https://lunbo.ottiptv.cc/huya/21241782
-#EXTINF:-1 group-title="HS港澳台直播",种瓜得弟弟
-https://mursor.ottiptv.cc/huya/11352872
-#EXTINF:-1 group-title="HS港澳台直播",种瓜得弟弟
-https://lunbo.ottiptv.cc/huya/11352872
-#EXTINF:-1 group-title="HS港澳台直播",笨鸟最后飞
-https://lunbo.ottiptv.cc/douyu/7360064
-#EXTINF:-1 group-title="HS港澳台直播",经典剧好看
-https://mursor.ottiptv.cc/huya/23490183
-#EXTINF:-1 group-title="HS港澳台直播",经典剧好看
-https://lunbo.ottiptv.cc/huya/23490183
-#EXTINF:-1 group-title="HS港澳台直播",绿色修狗
-https://mursor.ottiptv.cc/huya/11352947
-#EXTINF:-1 group-title="HS港澳台直播",绿色修狗
-https://lunbo.ottiptv.cc/huya/11352947
-#EXTINF:-1 group-title="HS港澳台直播",老文的快乐生活
-https://mursor.ottiptv.cc/huya/21267475
-#EXTINF:-1 group-title="HS港澳台直播",老文的快乐生活
-https://lunbo.ottiptv.cc/huya/21267475
-#EXTINF:-1 group-title="HS港澳台直播",虎扯新车
-https://mursor.ottiptv.cc/huya/26355820
-#EXTINF:-1 group-title="HS港澳台直播",虎扯新车
-https://lunbo.ottiptv.cc/huya/26355820
-#EXTINF:-1 group-title="HS港澳台直播",虎牙院线
-https://mursor.ottiptv.cc/huya/16020022
-#EXTINF:-1 group-title="HS港澳台直播",虎牙院线
-https://lunbo.ottiptv.cc/huya/16020022
-#EXTINF:-1 group-title="HS港澳台直播",谷润熊掌
-https://mursor.ottiptv.cc/huya/31227344
-#EXTINF:-1 group-title="HS港澳台直播",谷润熊掌
-https://lunbo.ottiptv.cc/huya/31227344
-#EXTINF:-1 group-title="HS港澳台直播",超能力是放pi
-https://mursor.ottiptv.cc/huya/11352906
-#EXTINF:-1 group-title="HS港澳台直播",超能力是放pi
-https://lunbo.ottiptv.cc/huya/11352906
-#EXTINF:-1 group-title="HS港澳台直播",辰乐-NCTDREAM
-https://mursor.ottiptv.cc/huya/660271
-#EXTINF:-1 group-title="HS港澳台直播",辰乐-NCTDREAM
-https://lunbo.ottiptv.cc/huya/660271
-#EXTINF:-1 group-title="HS港澳台直播",酒窝储存机
-https://mursor.ottiptv.cc/huya/11602043
-#EXTINF:-1 group-title="HS港澳台直播",酒窝储存机
-https://lunbo.ottiptv.cc/huya/11602043
-#EXTINF:-1 group-title="HS港澳台直播",野外生存技巧
-https://mursor.ottiptv.cc/huya/24609809
-#EXTINF:-1 group-title="HS港澳台直播",野外生存技巧
-https://lunbo.ottiptv.cc/huya/24609809
-#EXTINF:-1 group-title="HS港澳台直播",鬼畜娘
-https://mursor.ottiptv.cc/huya/21241803
-#EXTINF:-1 group-title="HS港澳台直播",鬼畜娘
-https://lunbo.ottiptv.cc/huya/21241803
-#EXTINF:-1 group-title="HS港澳台直播",【蜡笔小新】
-https://lunbo.ottiptv.cc/huya/24587878
-#EXTINF:-1 group-title="HS港澳台直播",南西视频
-https://mursor.ottiptv.cc/huya/16913382
-#EXTINF:-1 group-title="HS港澳台直播",南西视频
-https://lunbo.ottiptv.cc/huya/16913382
-#EXTINF:-1 group-title="HS港澳台直播",情绪调味料
-https://mursor.ottiptv.cc/huya/31001887
-#EXTINF:-1 group-title="HS港澳台直播",潇洒依旧广哥
-https://mursor.ottiptv.cc/huya/31371618
-#EXTINF:-1 group-title="HS港澳台直播",爱爱爱看剧
-https://mursor.ottiptv.cc/huya/31169587
-#EXTINF:-1 group-title="HS港澳台直播",爱爱爱看剧
-https://lunbo.ottiptv.cc/huya/31169587
-#EXTINF:-1 group-title="HS港澳台直播",玉女林青霞
-https://mursor.ottiptv.cc/huya/30631751
-#EXTINF:-1 group-title="HS港澳台直播",美娜影视
-https://mursor.ottiptv.cc/huya/31388739
-#EXTINF:-1 group-title="HS港澳台直播",虎ya-南风
-https://mursor.ottiptv.cc/huya/24607121
-#EXTINF:-1 group-title="HS港澳台直播",那年、盛夏
-https://mursor.ottiptv.cc/huya/31443826
-#EXTINF:-1 group-title="HS港澳台直播",Ido漫说
-https://mursor.ottiptv.cc/douyu/9456379
-#EXTINF:-1 group-title="HS港澳台直播",Ido漫说
-https://lunbo.ottiptv.cc/douyu/9456379
-#EXTINF:-1 group-title="HS港澳台直播",MK青凌
-https://mursor.ottiptv.cc/douyu/9488836
-#EXTINF:-1 group-title="HS港澳台直播",MK青凌
-https://lunbo.ottiptv.cc/douyu/9488836
-#EXTINF:-1 group-title="HS港澳台直播",Rabbit每日爆料
-https://mursor.ottiptv.cc/douyu/9685652
-#EXTINF:-1 group-title="HS港澳台直播",Rabbit每日爆料
-https://lunbo.ottiptv.cc/douyu/9685652
-#EXTINF:-1 group-title="HS港澳台直播",TUOK肖恩
-https://mursor.ottiptv.cc/douyu/9392433
-#EXTINF:-1 group-title="HS港澳台直播",TUOK肖恩
-https://lunbo.ottiptv.cc/douyu/9392433
-#EXTINF:-1 group-title="HS港澳台直播",乡村水龙
-https://mursor.ottiptv.cc/douyu/9486905
-#EXTINF:-1 group-title="HS港澳台直播",乡村水龙
-https://lunbo.ottiptv.cc/douyu/9486905
-#EXTINF:-1 group-title="HS港澳台直播",冬粮说故事
-https://mursor.ottiptv.cc/douyu/5192695
-#EXTINF:-1 group-title="HS港澳台直播",冬粮说故事
-https://lunbo.ottiptv.cc/douyu/5192695
-#EXTINF:-1 group-title="HS港澳台直播",剧燃有趣
-https://mursor.ottiptv.cc/douyu/10329702
-#EXTINF:-1 group-title="HS港澳台直播",剧燃有趣
-https://lunbo.ottiptv.cc/douyu/10329702
-#EXTINF:-1 group-title="HS港澳台直播",卡皮君本人
-https://mursor.ottiptv.cc/douyu/9050486
-#EXTINF:-1 group-title="HS港澳台直播",卡皮君本人
-https://lunbo.ottiptv.cc/douyu/9050486
-#EXTINF:-1 group-title="HS港澳台直播",可乐家的老骑士
-https://mursor.ottiptv.cc/douyu/9958943
-#EXTINF:-1 group-title="HS港澳台直播",可乐家的老骑士
-https://lunbo.ottiptv.cc/douyu/9958943
-#EXTINF:-1 group-title="HS港澳台直播",咸车
-https://mursor.ottiptv.cc/douyu/9498554
-#EXTINF:-1 group-title="HS港澳台直播",咸车
-https://lunbo.ottiptv.cc/douyu/9498554
-#EXTINF:-1 group-title="HS港澳台直播",多巴安工作室
-https://mursor.ottiptv.cc/douyu/9446799
-#EXTINF:-1 group-title="HS港澳台直播",多巴安工作室
-https://lunbo.ottiptv.cc/douyu/9446799
-#EXTINF:-1 group-title="HS港澳台直播",宇宙探索飞船
-https://mursor.ottiptv.cc/douyu/9456028
-#EXTINF:-1 group-title="HS港澳台直播",小红在农村
-https://mursor.ottiptv.cc/douyu/1492444
-#EXTINF:-1 group-title="HS港澳台直播",小红在农村
-https://lunbo.ottiptv.cc/douyu/1492444
-#EXTINF:-1 group-title="HS港澳台直播",悉奇
-https://mursor.ottiptv.cc/douyu/9401473
-#EXTINF:-1 group-title="HS港澳台直播",悉奇
-https://lunbo.ottiptv.cc/douyu/9401473
-#EXTINF:-1 group-title="HS港澳台直播",用户9324958648
-https://mursor.ottiptv.cc/douyu/4716
-#EXTINF:-1 group-title="HS港澳台直播",用户9324958648
-https://lunbo.ottiptv.cc/douyu/4716
-#EXTINF:-1 group-title="HS港澳台直播",碎片记
-https://mursor.ottiptv.cc/douyu/9412981
-#EXTINF:-1 group-title="HS港澳台直播",碎片记
-https://lunbo.ottiptv.cc/douyu/9412981
-#EXTINF:-1 group-title="HS港澳台直播",维塔利在野外
-https://mursor.ottiptv.cc/douyu/9804068
-#EXTINF:-1 group-title="HS港澳台直播",维塔利在野外
-https://lunbo.ottiptv.cc/douyu/9804068
-#EXTINF:-1 group-title="HS港澳台直播",跟着盟哥去探秘
-https://mursor.ottiptv.cc/douyu/1178229
-#EXTINF:-1 group-title="HS港澳台直播",跟着盟哥去探秘
-https://lunbo.ottiptv.cc/douyu/1178229
-#EXTINF:-1 group-title="HS港澳台直播",钓鱼欧尼AnglerJJung
-https://mursor.ottiptv.cc/douyu/10616765
-#EXTINF:-1 group-title="HS港澳台直播",钓鱼欧尼AnglerJJung
-https://lunbo.ottiptv.cc/douyu/10616765
-#EXTINF:-1 group-title="HS港澳台直播",铁头与橘子
-https://mursor.ottiptv.cc/douyu/9450942
-#EXTINF:-1 group-title="HS港澳台直播",铁头与橘子
-https://lunbo.ottiptv.cc/douyu/9450942
-#EXTINF:-1 group-title="HS港澳台直播",隐紫大人不会吐槽
-https://mursor.ottiptv.cc/douyu/9207457
-#EXTINF:-1 group-title="HS港澳台直播",隐紫大人不会吐槽
-https://lunbo.ottiptv.cc/douyu/9207457
-#EXTINF:-1 group-title="HS港澳台直播",中华英雄之风云再起
-https://mursor.ottiptv.cc/yy/1354932402
-#EXTINF:-1 group-title="HS港澳台直播",中华英雄之风云再起
-https://lunbo.ottiptv.cc/yy/1354932402
-#EXTINF:-1 group-title="HS港澳台直播",兔牙妹吖正在直播
-https://mursor.ottiptv.cc/yy/1353782648
-#EXTINF:-1 group-title="HS港澳台直播",哑巴竟然会说话
-https://mursor.ottiptv.cc/yy/1354932427
-#EXTINF:-1 group-title="HS港澳台直播",哑巴竟然会说话
-https://lunbo.ottiptv.cc/yy/1354932427
-#EXTINF:-1 group-title="HS港澳台直播",国内经典玄幻
-https://mursor.ottiptv.cc/yy/1354932444
-#EXTINF:-1 group-title="HS港澳台直播",我是谁：失忆强者寻真身
-https://mursor.ottiptv.cc/yy/1382736882
-#EXTINF:-1 group-title="HS港澳台直播",我是谁：失忆强者寻真身
-https://lunbo.ottiptv.cc/yy/1382736882
-#EXTINF:-1 group-title="HS港澳台直播",搬山道人之落天荒
-https://mursor.ottiptv.cc/yy/1382736916
-#EXTINF:-1 group-title="HS港澳台直播",新时代农村青年的热血奋斗记
-https://mursor.ottiptv.cc/yy/1382736715
-#EXTINF:-1 group-title="HS港澳台直播",无双花木兰
-https://mursor.ottiptv.cc/yy/1382749917
-#EXTINF:-1 group-title="HS港澳台直播",无双花木兰
-https://lunbo.ottiptv.cc/yy/1382749917
-#EXTINF:-1 group-title="HS港澳台直播",瓦尔多
-https://mursor.ottiptv.cc/yy/1354936122
-#EXTINF:-1 group-title="HS港澳台直播",瓦尔多
-https://lunbo.ottiptv.cc/yy/1354936122
-#EXTINF:-1 group-title="HS港澳台直播",看十四天之暖春来如何治愈严冬
-https://mursor.ottiptv.cc/yy/1354936154
+#EXTINF:-1 group-title="HS港澳台直播",往事vs随风1
+https://mursor.ottiptv.cc/douyu/3113309
+#EXTINF:-1 group-title="HS港澳台直播",往事vs随风1
+https://lunbo.ottiptv.cc/douyu/3113309
+#EXTINF:-1 group-title="HS港澳台直播",微风孝王都
+https://mursor.ottiptv.cc/huya/26355794
+#EXTINF:-1 group-title="HS港澳台直播",微风孝王都
+https://lunbo.ottiptv.cc/huya/26355794
+#EXTINF:-1 group-title="HS港澳台直播",必须在11点前睡觉
+https://mursor.ottiptv.cc/huya/23865025
+#EXTINF:-1 group-title="HS港澳台直播",必须在11点前睡觉
+https://lunbo.ottiptv.cc/huya/23865025
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://mursor.ottiptv.cc/huya/21241815
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://mursor.ottiptv.cc/huya/21241844
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://mursor.ottiptv.cc/huya/24314163
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://mursor.ottiptv.cc/huya/21241840
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://mursor.ottiptv.cc/huya/24314160
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://mursor.ottiptv.cc/huya/24314021
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://mursor.ottiptv.cc/huya/24314159
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://mursor.ottiptv.cc/huya/21241845
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://mursor.ottiptv.cc/huya/20985853
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://mursor.ottiptv.cc/huya/21241843
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://mursor.ottiptv.cc/huya/24314162
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://mursor.ottiptv.cc/huya/24314158
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://mursor.ottiptv.cc/huya/24314157
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://mursor.ottiptv.cc/huya/20985765
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://mursor.ottiptv.cc/huya/21059616
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://mursor.ottiptv.cc/huya/24314166
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://mursor.ottiptv.cc/huya/21241801
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://mursor.ottiptv.cc/huya/24314165
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://mursor.ottiptv.cc/huya/21241841
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://lunbo.ottiptv.cc/huya/24314021
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://lunbo.ottiptv.cc/huya/21241815
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://lunbo.ottiptv.cc/huya/21241840
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://lunbo.ottiptv.cc/huya/21241845
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://lunbo.ottiptv.cc/huya/24314163
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://lunbo.ottiptv.cc/huya/21241841
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://lunbo.ottiptv.cc/huya/21241843
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://lunbo.ottiptv.cc/huya/24314160
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://lunbo.ottiptv.cc/huya/24314165
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://lunbo.ottiptv.cc/huya/20985853
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://lunbo.ottiptv.cc/huya/24314159
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://lunbo.ottiptv.cc/huya/24314157
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://lunbo.ottiptv.cc/huya/21241801
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://lunbo.ottiptv.cc/huya/24314166
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://lunbo.ottiptv.cc/huya/21059616
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://lunbo.ottiptv.cc/huya/24314162
+#EXTINF:-1 group-title="HS港澳台直播",我是一颗小虎牙
+https://lunbo.ottiptv.cc/huya/21241844
+#EXTINF:-1 group-title="HS港澳台直播",我的朋友陈白露小姐
+https://mursor.ottiptv.cc/huya/11352917
+#EXTINF:-1 group-title="HS港澳台直播",我的朋友陈白露小姐
+https://lunbo.ottiptv.cc/huya/11352917
+#EXTINF:-1 group-title="HS港澳台直播",战斗联盟
+https://mursor.ottiptv.cc/huya/11342413
+#EXTINF:-1 group-title="HS港澳台直播",战斗联盟
+https://lunbo.ottiptv.cc/huya/11342413
+#EXTINF:-1 group-title="HS港澳台直播",昔日女神柳清茶
+https://mursor.ottiptv.cc/huya/11279247
+#EXTINF:-1 group-title="HS港澳台直播",昔日女神柳清茶
+https://lunbo.ottiptv.cc/huya/11279247
+#EXTINF:-1 group-title="HS港澳台直播",替你挨过揍的朋友
+https://mursor.ottiptv.cc/huya/11602045
+#EXTINF:-1 group-title="HS港澳台直播",替你挨过揍的朋友
+https://lunbo.ottiptv.cc/huya/11602045
+#EXTINF:-1 group-title="HS港澳台直播",林正英百年老粉
+https://mursor.ottiptv.cc/huya/21059619
+#EXTINF:-1 group-title="HS港澳台直播",林正英百年老粉
+https://lunbo.ottiptv.cc/huya/21059619
+#EXTINF:-1 group-title="HS港澳台直播",梁非凡吃点啥
+https://mursor.ottiptv.cc/huya/21059577
+#EXTINF:-1 group-title="HS港澳台直播",梁非凡吃点啥
+https://lunbo.ottiptv.cc/huya/21059577
+#EXTINF:-1 group-title="HS港澳台直播",港剧热爱者
+https://mursor.ottiptv.cc/huya/29465857
+#EXTINF:-1 group-title="HS港澳台直播",港剧热爱者
+https://lunbo.ottiptv.cc/huya/29465857
+#EXTINF:-1 group-title="HS港澳台直播",港剧职场日记
+https://mursor.ottiptv.cc/huya/23903164
+#EXTINF:-1 group-title="HS港澳台直播",港剧职场日记
+https://lunbo.ottiptv.cc/huya/23903164
+#EXTINF:-1 group-title="HS港澳台直播",激战欧罗巴
+https://mursor.ottiptv.cc/huya/29465876
+#EXTINF:-1 group-title="HS港澳台直播",激战欧罗巴
+https://lunbo.ottiptv.cc/huya/29465876
+#EXTINF:-1 group-title="HS港澳台直播",白菘无人省
+https://mursor.ottiptv.cc/huya/26355864
+#EXTINF:-1 group-title="HS港澳台直播",白菘无人省
+https://lunbo.ottiptv.cc/huya/26355864
+#EXTINF:-1 group-title="HS港澳台直播",童可可
+https://mursor.ottiptv.cc/huya/11352967
+#EXTINF:-1 group-title="HS港澳台直播",童可可
+https://lunbo.ottiptv.cc/huya/11352967
+#EXTINF:-1 group-title="HS港澳台直播",笙歌
+https://mursor.ottiptv.cc/huya/11352965
+#EXTINF:-1 group-title="HS港澳台直播",纯情萨摩火辣辣
+https://mursor.ottiptv.cc/huya/26355831
+#EXTINF:-1 group-title="HS港澳台直播",纯情萨摩火辣辣
+https://lunbo.ottiptv.cc/huya/26355831
+#EXTINF:-1 group-title="HS港澳台直播",老实的小虎牙
+https://mursor.ottiptv.cc/huya/21059609
+#EXTINF:-1 group-title="HS港澳台直播",而莫善者恶之
+https://mursor.ottiptv.cc/huya/26355775
+#EXTINF:-1 group-title="HS港澳台直播",而莫善者恶之
+https://lunbo.ottiptv.cc/huya/26355775
+#EXTINF:-1 group-title="HS港澳台直播",耳姬
+https://mursor.ottiptv.cc/huya/21241812
+#EXTINF:-1 group-title="HS港澳台直播",耳姬
+https://lunbo.ottiptv.cc/huya/21241812
+#EXTINF:-1 group-title="HS港澳台直播",菌边村艾克
+https://mursor.ottiptv.cc/huya/29465872
+#EXTINF:-1 group-title="HS港澳台直播",菌边村艾克
+https://lunbo.ottiptv.cc/huya/29465872
+#EXTINF:-1 group-title="HS港澳台直播",蝉噪见之矣
+https://mursor.ottiptv.cc/huya/29982609
+#EXTINF:-1 group-title="HS港澳台直播",蝉噪见之矣
+https://lunbo.ottiptv.cc/huya/29982609
+#EXTINF:-1 group-title="HS港澳台直播",黑羽
+https://mursor.ottiptv.cc/huya/20985791
+#EXTINF:-1 group-title="HS港澳台直播",黑羽
+https://lunbo.ottiptv.cc/huya/20985791
+#EXTINF:-1 group-title="HS港澳台直播",乔我说游戏
+https://mursor.ottiptv.cc/huya/17943364
+#EXTINF:-1 group-title="HS港澳台直播",乔我说游戏
+https://lunbo.ottiptv.cc/huya/17943364
+#EXTINF:-1 group-title="HS港澳台直播",如来解说
+https://mursor.ottiptv.cc/huya/29856678
+#EXTINF:-1 group-title="HS港澳台直播",小猫影视
+https://mursor.ottiptv.cc/huya/30569079
+#EXTINF:-1 group-title="HS港澳台直播",开麦微绛紫
+https://mursor.ottiptv.cc/huya/31402261
+#EXTINF:-1 group-title="HS港澳台直播",我是三三呀
+https://lunbo.ottiptv.cc/huya/25105263
+#EXTINF:-1 group-title="HS港澳台直播",放晴琴音
+https://mursor.ottiptv.cc/huya/31371713
+#EXTINF:-1 group-title="HS港澳台直播",柔式解压
+https://mursor.ottiptv.cc/huya/30764819
+#EXTINF:-1 group-title="HS港澳台直播",柔式解压
+https://lunbo.ottiptv.cc/huya/30764819
+#EXTINF:-1 group-title="HS港澳台直播",玉妮啵啵
+https://mursor.ottiptv.cc/huya/31292904
+#EXTINF:-1 group-title="HS港澳台直播",玉妮啵啵
+https://lunbo.ottiptv.cc/huya/31292904
+#EXTINF:-1 group-title="HS港澳台直播",羊羊
+https://mursor.ottiptv.cc/huya/30080211
+#EXTINF:-1 group-title="HS港澳台直播",羊羊
+https://lunbo.ottiptv.cc/huya/30080211
+#EXTINF:-1 group-title="HS港澳台直播",蓬蓬带你看剧
+https://mursor.ottiptv.cc/huya/30309986
+#EXTINF:-1 group-title="HS港澳台直播",二次元fans鹿鹿
+https://mursor.ottiptv.cc/douyu/8661526
+#EXTINF:-1 group-title="HS港澳台直播",二次元fans鹿鹿
+https://lunbo.ottiptv.cc/douyu/8661526
+#EXTINF:-1 group-title="HS港澳台直播",八幡老师1
+https://mursor.ottiptv.cc/douyu/9272043
+#EXTINF:-1 group-title="HS港澳台直播",八幡老师1
+https://lunbo.ottiptv.cc/douyu/9272043
+#EXTINF:-1 group-title="HS港澳台直播",史君观影
+https://mursor.ottiptv.cc/douyu/9644669
+#EXTINF:-1 group-title="HS港澳台直播",史君观影
+https://lunbo.ottiptv.cc/douyu/9644669
+#EXTINF:-1 group-title="HS港澳台直播",周队长captain
+https://mursor.ottiptv.cc/douyu/9023539
+#EXTINF:-1 group-title="HS港澳台直播",周队长captain
+https://lunbo.ottiptv.cc/douyu/9023539
+#EXTINF:-1 group-title="HS港澳台直播",小艾大叔
+https://mursor.ottiptv.cc/douyu/9314668
+#EXTINF:-1 group-title="HS港澳台直播",小艾大叔
+https://lunbo.ottiptv.cc/douyu/9314668
+#EXTINF:-1 group-title="HS港澳台直播",探秘者大正
+https://mursor.ottiptv.cc/douyu/9330485
+#EXTINF:-1 group-title="HS港澳台直播",探秘者大正
+https://lunbo.ottiptv.cc/douyu/9330485
+#EXTINF:-1 group-title="HS港澳台直播",文西与阿漆
+https://mursor.ottiptv.cc/douyu/8737695
+#EXTINF:-1 group-title="HS港澳台直播",文西与阿漆
+https://lunbo.ottiptv.cc/douyu/8737695
+#EXTINF:-1 group-title="HS港澳台直播",本主儿
+https://mursor.ottiptv.cc/douyu/9565677
+#EXTINF:-1 group-title="HS港澳台直播",本主儿
+https://lunbo.ottiptv.cc/douyu/9565677
+#EXTINF:-1 group-title="HS港澳台直播",树根龙门阵
+https://mursor.ottiptv.cc/douyu/1833459
+#EXTINF:-1 group-title="HS港澳台直播",树根龙门阵
+https://lunbo.ottiptv.cc/douyu/1833459
+#EXTINF:-1 group-title="HS港澳台直播",海森堡事件录
+https://mursor.ottiptv.cc/douyu/9754849
+#EXTINF:-1 group-title="HS港澳台直播",海森堡事件录
+https://lunbo.ottiptv.cc/douyu/9754849
+#EXTINF:-1 group-title="HS港澳台直播",爱好恐怖片的美男子
+https://mursor.ottiptv.cc/douyu/9280384
+#EXTINF:-1 group-title="HS港澳台直播",爱好恐怖片的美男子
+https://lunbo.ottiptv.cc/douyu/9280384
+#EXTINF:-1 group-title="HS港澳台直播",理娱打挺疼
+https://mursor.ottiptv.cc/douyu/2925563
+#EXTINF:-1 group-title="HS港澳台直播",理娱打挺疼
+https://lunbo.ottiptv.cc/douyu/2925563
+#EXTINF:-1 group-title="HS港澳台直播",肥宅小草
+https://mursor.ottiptv.cc/douyu/8887438
+#EXTINF:-1 group-title="HS港澳台直播",肥宅小草
+https://lunbo.ottiptv.cc/douyu/8887438
+#EXTINF:-1 group-title="HS港澳台直播",莫扎金
+https://mursor.ottiptv.cc/douyu/9272077
+#EXTINF:-1 group-title="HS港澳台直播",莫扎金
+https://lunbo.ottiptv.cc/douyu/9272077
+#EXTINF:-1 group-title="HS港澳台直播",铁牛杰哥
+https://mursor.ottiptv.cc/douyu/8815425
+#EXTINF:-1 group-title="HS港澳台直播",铁牛杰哥
+https://lunbo.ottiptv.cc/douyu/8815425
+#EXTINF:-1 group-title="HS港澳台直播",阿坤在努力
+https://mursor.ottiptv.cc/douyu/9407329
+#EXTINF:-1 group-title="HS港澳台直播",阿坤在努力
+https://lunbo.ottiptv.cc/douyu/9407329
+#EXTINF:-1 group-title="HS港澳台直播",鸡蛋高V
+https://mursor.ottiptv.cc/douyu/9367188
+#EXTINF:-1 group-title="HS港澳台直播",鸡蛋高V
+https://lunbo.ottiptv.cc/douyu/9367188
+#EXTINF:-1 group-title="HS港澳台直播",【狂飙】
+https://mursor.ottiptv.cc/yy/1354806550
+#EXTINF:-1 group-title="HS港澳台直播",不用加班真开心
+https://mursor.ottiptv.cc/yy/1354930924
+#EXTINF:-1 group-title="HS港澳台直播",不用加班真开心
+https://lunbo.ottiptv.cc/yy/1354930924
+#EXTINF:-1 group-title="HS港澳台直播",大台风
+https://mursor.ottiptv.cc/yy/1382735583
+#EXTINF:-1 group-title="HS港澳台直播",小朋友可爱到家了
+https://mursor.ottiptv.cc/yy/1354930887
+#EXTINF:-1 group-title="HS港澳台直播",小朋友可爱到家了
+https://lunbo.ottiptv.cc/yy/1354930887
+#EXTINF:-1 group-title="HS港澳台直播",洪金宝福星系列
+https://mursor.ottiptv.cc/yy/1354924839
+#EXTINF:-1 group-title="HS港澳台直播",洪金宝福星系列
+https://lunbo.ottiptv.cc/yy/1354924839
+#EXTINF:-1 group-title="HS港澳台直播",港片喜剧动作
+https://mursor.ottiptv.cc/yy/1355480591
+#EXTINF:-1 group-title="HS港澳台直播",烈焰战车破黑暗
+https://mursor.ottiptv.cc/yy/1382735559
+#EXTINF:-1 group-title="HS港澳台直播",烈焰战车破黑暗
+https://lunbo.ottiptv.cc/yy/1382735559
+#EXTINF:-1 group-title="HS港澳台直播",甜甜的恋爱这狗粮我吃了
+https://mursor.ottiptv.cc/yy/1354932438
+#EXTINF:-1 group-title="HS港澳台直播",甜甜的恋爱这狗粮我吃了
+https://lunbo.ottiptv.cc/yy/1354932438
+#EXTINF:-1 group-title="HS港澳台直播",监狱风云2
+https://mursor.ottiptv.cc/yy/1354933540
+#EXTINF:-1 group-title="HS港澳台直播",监狱风云2
+https://lunbo.ottiptv.cc/yy/1354933540
+#EXTINF:-1 group-title="HS港澳台直播",空中决战
+https://mursor.ottiptv.cc/yy/1382736880
+#EXTINF:-1 group-title="HS港澳台直播",空中决战
+https://lunbo.ottiptv.cc/yy/1382736880
 #EXTINF:-1 group-title="HS港澳台直播",第8号当铺
 https://mursor.ottiptv.cc/yy/1382736905
 #EXTINF:-1 group-title="HS港澳台直播",第8号当铺
 https://lunbo.ottiptv.cc/yy/1382736905
-#EXTINF:-1 group-title="HS港澳台直播",轻松+愉快
-https://mursor.ottiptv.cc/yy/1382736874
-#EXTINF:-1 group-title="HS港澳台直播",轻松+愉快
-https://lunbo.ottiptv.cc/yy/1382736874
-#EXTINF:-1 group-title="HS港澳台直播",陪你一起看好剧
-https://mursor.ottiptv.cc/yy/1354932359
-#EXTINF:-1 group-title="HS港澳台直播",非典型恋爱
-https://mursor.ottiptv.cc/yy/1354936157
-#EXTINF:-1 group-title="HS港澳台直播",非典型恋爱
-https://lunbo.ottiptv.cc/yy/1354936157
+#EXTINF:-1 group-title="HS港澳台直播",聊天必备技能
+https://mursor.ottiptv.cc/yy/1354936178
+#EXTINF:-1 group-title="HS港澳台直播",迈阿密行动街头狂飙
+https://mursor.ottiptv.cc/yy/1354936228
+#EXTINF:-1 group-title="HS港澳台直播",金牌配角达叔系列
+https://mursor.ottiptv.cc/yy/1354888728
+#EXTINF:-1 group-title="HS港澳台直播",金牌配角达叔系列
+https://lunbo.ottiptv.cc/yy/1354888728
+#EXTINF:-1 group-title="HS港澳台直播",长夜危机
+https://mursor.ottiptv.cc/yy/1382736893
+#EXTINF:-1 group-title="HS港澳台直播",长夜危机
+https://lunbo.ottiptv.cc/yy/1382736893
+#EXTINF:-1 group-title="HS港澳台直播",靓剑
+https://mursor.ottiptv.cc/yy/1356043643
+#EXTINF:-1 group-title="HS港澳台直播",靓剑
+https://lunbo.ottiptv.cc/yy/1356043643
+#EXTINF:-1 group-title="HS港澳台直播",靓剑
+https://lunbo.ottiptv.cc/yy/1382658790
+#EXTINF:-1 group-title="HS港澳台直播",都市
+http://tvcdn.stream3.hndt.com/tv/65c3fbc5017e1000fde13faa00000000_transios/playlist.m3u8?wsSecret=fedb352cd577f2875be3bfc3302afc7f&wsTime=1798614255
 #EXTINF:-1 group-title="HS港澳台直播",民生
-http://tvcdn.stream3.hndt.com/tv/65bef28a017e10009c49d5f900000000_transios/playlist.m3u8?wsSecret=c79e9929d5b5e7206813b72192d8ae8c&wsTime=1798531471
+http://tvcdn.stream3.hndt.com/tv/65bef28a017e10009c49d5f900000000_transios/playlist.m3u8?wsSecret=6da0ac356f132ba1c46a448831d95ba1&wsTime=1798614255
+#EXTINF:-1 group-title="HS港澳台直播",法治
+http://tvcdn.stream3.hndt.com/tv/65be54a9017e1000af59fb4800000000_transios/playlist.m3u8?wsSecret=661f14e9e658ee033f821de1ef52603b&wsTime=1798614255
+#EXTINF:-1 group-title="HS港澳台直播",河南乡村
+http://tvcdn.stream3.hndt.com/tv/65b8302b017e100019dc540f00000000_transios/playlist.m3u8?wsSecret=e29186ea5783ab3ddefd64436427d63a&wsTime=1798614255
+#EXTINF:-1 group-title="HS港澳台直播",文物宝库
+https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=aa2530f366eb54b91b599959868f8ecf&wsTime=1798614255
+#EXTINF:-1 group-title="HS港澳台直播",武术
+https://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&txTime=7ABB976A&wsSecret=a68ff1d675be87e704cb43b382e6fdf4&wsTime=1798614255
+#EXTINF:-1 group-title="HS港澳台直播",国学
+http://tvcdn.stream3.hndt.com/tv/647f9277018410008cf925e200000000_transios/playlist.m3u8?wsSecret=261573a851299711f11245fcb62b386e&wsTime=1798614255
 #EXTINF:-1 group-title="HS港澳台直播",欢腾购物
-http://tvcdn.stream3.hndt.com/tv/65ba653b017e1000d4ee41c700000000_transios/playlist.m3u8?wsSecret=d8950595d6e0d701aa6784a13c78b668&wsTime=1798531471
-#EXTINF:-1 group-title="HS港澳台直播",CCTV4中文国际
-http://113.25.252.226:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
+http://tvcdn.stream3.hndt.com/tv/65ba653b017e1000d4ee41c700000000_transios/playlist.m3u8?wsSecret=217f889be06b35dd301942688f1e3749&wsTime=1798614255
+#EXTINF:-1 group-title="HS港澳台直播",CCTV4欧洲
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv4ouhd/50/index.m3u8?msisdn=20261230100242648e86d244284f6f902d33b61dfca56d&mdspid=&spid=699004&netType=0&sid=2200179315&pid=2028597139&timestamp=20261230100242&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608807419&ParentNodeID=-99&assertID=2200179315&client_ip=218.28.233.106&SecurityKey=20261230100242&promotionId=&mvid=2200179315&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=5b460a4e8a04b2aef214363d4bba87b7
 #EXTINF:-1 group-title="HS港澳台直播",CCTV4美洲
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv4meihd/50/index.m3u8?msisdn=202612291002422adfd213a1594149ba251b667f19c123&mdspid=&spid=699004&netType=0&sid=2200179344&pid=2028597139&timestamp=20261229100242&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608807416&ParentNodeID=-99&assertID=2200179344&client_ip=218.28.233.106&SecurityKey=20261229100242&promotionId=&mvid=2200179344&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=ce90dafb15ef84ac2fb1420e9cb46d1b
-#EXTINF:-1 group-title="HS港澳台直播",CGTN西班牙语
-http://hlsztemgsplive.miguvideo.com:8080/envivo_v/2018/SD/cctv/xibanya/1000/index.m3u8?msisdn=20261229100243c774766e0c2e4aa899e708cc2dfa1232&mdspid=&spid=699004&netType=0&sid=2200179337&pid=2028597139&timestamp=20261229100243&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609006450&ParentNodeID=-99&assertID=2200179337&client_ip=218.28.233.106&SecurityKey=20261229100243&promotionId=&mvid=2200179337&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=ef166c34ff50215947e7a160f414cf5a
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv4meihd/50/index.m3u8?msisdn=20261230100242048247de5b044403a708c9a531bfcaba&mdspid=&spid=699004&netType=0&sid=2200179344&pid=2028597139&timestamp=20261230100242&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608807416&ParentNodeID=-99&assertID=2200179344&client_ip=218.28.233.106&SecurityKey=20261230100242&promotionId=&mvid=2200179344&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=65482947d596913a4b448d64e46679fb
 #EXTINF:-1 group-title="HS港澳台直播",CGTN法语
-http://hlsztemgsplive.miguvideo.com:8080/envivo_v/2018/SD/cctv/fayu/1000/index.m3u8?msisdn=20261229100243d756fd015a9d4fd9a5e2e40376c3a1ae&mdspid=&spid=699004&netType=0&sid=2200179324&pid=2028597139&timestamp=20261229100243&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609006476&ParentNodeID=-99&assertID=2200179324&client_ip=218.28.233.106&SecurityKey=20261229100243&promotionId=&mvid=2200179324&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=08cf1113fd280a8bb6e4b10c4024d96d
-#EXTINF:-1 group-title="HS港澳台直播",CGTN
-http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/cctvnews/1000/index.m3u8?msisdn=20261229100243541e6e9077ac42d2a5ed2bdfb1e83150&mdspid=&spid=699004&netType=0&sid=2202196407&pid=2028597139&timestamp=20261229100243&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609017205&ParentNodeID=-99&assertID=2202196407&client_ip=218.28.233.106&SecurityKey=20261229100243&promotionId=&mvid=2202196407&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=6ff575550db2983011a4ec1cb212089f
-#EXTINF:-1 group-title="HS港澳台直播",体坛名栏汇
-http://hlsztemgsplive.miguvideo.com:8080/wd_r3/cctv/titanminglan/600/index.m3u8?msisdn=202612291002442854f5dd66884f1cb3f4aa15fb2e80b1&mdspid=&spid=699004&netType=0&sid=5500315687&pid=2028597139&timestamp=20261229100244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=629943305&ParentNodeID=-99&assertID=5500315687&client_ip=218.28.233.106&SecurityKey=20261229100244&promotionId=&mvid=5101034219&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=4a9163fcd8ad669353d5ab77eb39b7ae
-#EXTINF:-1 group-title="HS港澳台直播",四海钓鱼
-http://hlsztemgsplive.miguvideo.com:8080/wd_r4/peoplecn/shdiaoyu/600/index.m3u8?msisdn=20261229100244f8ddaae03bd74dbd8258bfde98b48e57&mdspid=&spid=600697&netType=0&sid=5910022184&pid=2028597139&timestamp=20261229100244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=637444975&ParentNodeID=-99&assertID=5910022184&client_ip=218.28.233.106&SecurityKey=20261229100244&promotionId=&mvid=5100132656&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=31d173d652dfffd8280985f22542fe07
-#EXTINF:-1 group-title="HS港澳台直播",中国农林卫视
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/zgnlws/50/20250804/index.m3u8?msisdn=2026122912024345230592a7bf4a18ba3f06cc4c4fce15&mdspid=&spid=600572&netType=0&sid=5910022186&pid=2028597139&timestamp=20261229120243&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=956904896&ParentNodeID=-99&assertID=5910022186&client_ip=218.28.233.106&SecurityKey=20261229120243&promotionId=&mvid=5900006709&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=0eeb08d295c67c500d343e55dc91001d
+http://hlsztemgsplive.miguvideo.com:8080/envivo_v/2018/SD/cctv/fayu/1000/index.m3u8?msisdn=20261230100243fb1e3d15df104d39a6d4c8c072474dd4&mdspid=&spid=699004&netType=0&sid=2200179324&pid=2028597139&timestamp=20261230100243&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609006476&ParentNodeID=-99&assertID=2200179324&client_ip=218.28.233.106&SecurityKey=20261230100243&promotionId=&mvid=2200179324&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=aa9854a32b339dc1e57ce1a0820cfac2
+#EXTINF:-1 group-title="HS港澳台直播",发现之旅
+http://hlsztemgsplive.miguvideo.com:8080/wd_r3/cnr/faxianzhilv/1000/index.m3u8?msisdn=202612301002436c34728a4b0a499ca306aa6656af702d&mdspid=&spid=699004&netType=0&sid=5500212893&pid=2028597139&timestamp=20261230100243&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878970&ParentNodeID=-99&assertID=5500212893&client_ip=218.28.233.106&SecurityKey=20261230100243&promotionId=&mvid=5100001701&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=ddd879b613d447bac0c780d657dabe74
+#EXTINF:-1 group-title="HS港澳台直播",赛事最经典
+http://hlsztemgsplive.miguvideo.com:8080/wd_r3/cctv/saishijingdian/600/index.m3u8?msisdn=202612301002446fc68197358e4ef697efc82535aad408&mdspid=&spid=699004&netType=0&sid=5500592947&pid=2028597139&timestamp=20261230100244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=646596895&ParentNodeID=-99&assertID=5500592947&client_ip=218.28.233.106&SecurityKey=20261230100244&promotionId=&mvid=5101034296&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=ce9a58a40f3ad07a12ab8882b17c1696
+#EXTINF:-1 group-title="HS港澳台直播",陕西体育休闲
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/sxtyxx/50/20250804/index.m3u8?msisdn=202612301002443a2c2d0856bd4009869bd36b3bf745ae&mdspid=&spid=600572&netType=0&sid=5910022189&pid=2028597139&timestamp=20261230100244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=956909356&ParentNodeID=-99&assertID=5910022189&client_ip=218.28.233.106&SecurityKey=20261230100244&promotionId=&mvid=5900006712&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=bb17b314e13daa46b947192d4502b9a5
+#EXTINF:-1 group-title="HS港澳台直播",24小时城市联赛轮播
+http://hlsztemgsplive.miguvideo.com:8080/migu/lunbo/ouzhoubei/50/20240603/index.m3u8?msisdn=202612301002443e4ceade4f0448ac926bba79286eed7f&mdspid=&spid=800033&netType=0&sid=5910022136&pid=2028597139&timestamp=20261230100244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=915512915&ParentNodeID=-99&assertID=5910022136&client_ip=218.28.233.106&SecurityKey=20261230100244&promotionId=&mvid=5900006618&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=d889cb14c0d7654c84a6be6cac2522e6
 #EXTINF:-1 group-title="HS港澳台直播",上视新闻综合
-http://hlsztemgsplive.miguvideo.com:8080/wd_r4/dfl/xinwenzonghehd/600/index.m3u8?msisdn=20261229120243c7525b73c18842ee888e645770b1e37d&mdspid=&spid=600697&netType=0&sid=5910022325&pid=2028597139&timestamp=20261229120243&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=651632657&ParentNodeID=-99&assertID=5910022325&client_ip=218.28.233.106&SecurityKey=20261229120243&promotionId=&mvid=5100001716&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=5b444177c7a3b9e122e7fbe3947ef13a
+http://hlsztemgsplive.miguvideo.com:8080/wd_r4/dfl/xinwenzonghehd/600/index.m3u8?msisdn=2026123008024331f16267bc504e2d9ce938a4a64b6a9e&mdspid=&spid=600697&netType=0&sid=5910022325&pid=2028597139&timestamp=20261230080243&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=651632657&ParentNodeID=-99&assertID=5910022325&client_ip=218.28.233.106&SecurityKey=20261230080243&promotionId=&mvid=5100001716&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=bb87a45d1533f80c4ce37b311617395e
 #EXTINF:-1 group-title="HS港澳台直播",上视东方影视
-http://hlsztemgsplive.miguvideo.com:8080/wd_r4/dfl/dianshijuhd/600/index.m3u8?msisdn=20261229100246d6df203728e2494bae24eeb262783d11&mdspid=&spid=699212&netType=0&sid=5500002274&pid=2028597139&timestamp=20261229100246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=617290047&ParentNodeID=-99&assertID=5500002274&client_ip=218.28.233.106&SecurityKey=20261229100246&promotionId=&mvid=5100001715&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=2961a8439a7a0de58cab6df7f2107164
+http://hlsztemgsplive.miguvideo.com:8080/wd_r4/dfl/dianshijuhd/600/index.m3u8?msisdn=2026123010024683d6e029c0784995af4fb750cf948703&mdspid=&spid=699212&netType=0&sid=5500002274&pid=2028597139&timestamp=20261230100246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=617290047&ParentNodeID=-99&assertID=5500002274&client_ip=218.28.233.106&SecurityKey=20261230100246&promotionId=&mvid=5100001715&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=a5ede5717699296f132a84157a4a6303
+#EXTINF:-1 group-title="HS港澳台直播",南京新闻综合
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/nanjingxwzh/50/20230719/index.m3u8?msisdn=202612300802435a52251443614f8092e603e754a21f15&mdspid=&spid=699067&netType=0&sid=5910021863&pid=2028597139&timestamp=20261230080243&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=838109047&ParentNodeID=-99&assertID=5910021863&client_ip=218.28.233.106&SecurityKey=20261230080243&promotionId=&mvid=5900006203&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=978697b9eec227bd1331d23c2a952889
+#EXTINF:-1 group-title="HS港澳台直播",南京教科
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/nanjingkj/50/20230719/index.m3u8?msisdn=20261230080244dee26aa42134412faee8ddf7df0711bd&mdspid=&spid=699067&netType=0&sid=5910021865&pid=2028597139&timestamp=20261230080244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=838153729&ParentNodeID=-99&assertID=5910021865&client_ip=218.28.233.106&SecurityKey=20261230080244&promotionId=&mvid=5900006205&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=6073603326fe65c0e39c376c1957fdc0
+#EXTINF:-1 group-title="HS港澳台直播",体育休闲
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/jstiyu/600/index.m3u8?msisdn=20261230100247da2512d1d279426db8e5cb4ebe86dd2f&mdspid=&spid=699067&netType=0&sid=5500260554&pid=2028597139&timestamp=20261230100247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=626064707&ParentNodeID=-99&assertID=5500260554&client_ip=218.28.233.106&SecurityKey=20261230100247&promotionId=&mvid=5100186459&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=d100fe521881e9620caf9ff663f8e48c
 #EXTINF:-1 group-title="HS港澳台直播",江苏城市
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/jschengshi/600/index.m3u8?msisdn=20261229120244ac95bcb5d26e42acaec7476725536a4d&mdspid=&spid=699067&netType=0&sid=5500260508&pid=2028597139&timestamp=20261229120244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=626064714&ParentNodeID=-99&assertID=5500260508&client_ip=218.28.233.106&SecurityKey=20261229120244&promotionId=&mvid=5100186409&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=58b8e123afcc9596372b4c38d4a12c56
-#EXTINF:-1 group-title="HS港澳台直播",江苏国际
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/jsguoji/600/index.m3u8?msisdn=20261229120244390b2d3ddeea4c1882d4d1f046fdc1d8&mdspid=&spid=699067&netType=0&sid=5500260577&pid=2028597139&timestamp=20261229120244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=626064674&ParentNodeID=-99&assertID=5500260577&client_ip=218.28.233.106&SecurityKey=20261229120244&promotionId=&mvid=5100186482&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=189ef36eed1f781b0029caa227229a54
-#EXTINF:-1 group-title="HS港澳台直播",江苏教育
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/jsjiaoyu/600/index.m3u8?msisdn=2026122912024452c19e1ced82430f88fdb0a8cc9aef39&mdspid=&spid=699067&netType=0&sid=5500287493&pid=2028597139&timestamp=20261229120244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=628008321&ParentNodeID=-99&assertID=5500287493&client_ip=218.28.233.106&SecurityKey=20261229120244&promotionId=&mvid=5101012819&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=3b92e3be14bb10cd5b03540c00bc9877
-#EXTINF:-1 group-title="HS港澳台直播",江苏影视
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/jsyingshi/600/index.m3u8?msisdn=202612291202450e6185046c984f14bd5aef23b905bcf7&mdspid=&spid=699067&netType=0&sid=5500260517&pid=2028597139&timestamp=20261229120245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=626064697&ParentNodeID=-99&assertID=5500260517&client_ip=218.28.233.106&SecurityKey=20261229120245&promotionId=&mvid=5100186424&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=d21d3bbc78f98f908a3601d486cb46be
-#EXTINF:-1 group-title="HS港澳台直播",江苏综艺
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/jszongyi/600/index.m3u8?msisdn=202612291202456c3e34a2a18f43fcbeff591b22333c28&mdspid=&spid=699067&netType=0&sid=5500260513&pid=2028597139&timestamp=20261229120245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=626065193&ParentNodeID=-99&assertID=5500260513&client_ip=218.28.233.106&SecurityKey=20261229120245&promotionId=&mvid=5100186420&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=f769617933484ff73179816c69c800c4
-#EXTINF:-1 group-title="HS港澳台直播",公共新闻
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/jsgonggong/600/index.m3u8?msisdn=202612291202457414601ca9214888b0cd4160a912874d&mdspid=&spid=699067&netType=0&sid=5500260520&pid=2028597139&timestamp=20261229120245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=626064693&ParentNodeID=-99&assertID=5500260520&client_ip=218.28.233.106&SecurityKey=20261229120245&promotionId=&mvid=5100186429&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=5f6c07beb52bc8d570cc1d45e14d4771
-#EXTINF:-1 group-title="HS港澳台直播",盐城新闻综合
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/ycxwzh/50/20250604/index.m3u8?msisdn=202612291202456fafa0b793b64a17bed714e47be881ce&mdspid=&spid=699067&netType=0&sid=5500469360&pid=2028597139&timestamp=20261229120245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639731825&ParentNodeID=-99&assertID=5500469360&client_ip=218.28.233.106&SecurityKey=20261229120245&promotionId=&mvid=5102012617&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=fa63676b4e444d2b966d226f6a06a067
-#EXTINF:-1 group-title="HS港澳台直播",泰州新闻综合
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/tzxinwenzonghe/600/index.m3u8?msisdn=2026122912024622b35d81302b48c098ee518cb9fdcc3d&mdspid=&spid=699067&netType=0&sid=5500469354&pid=2028597139&timestamp=20261229120246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639731818&ParentNodeID=-99&assertID=5500469354&client_ip=218.28.233.106&SecurityKey=20261229120246&promotionId=&mvid=5102012615&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=f04633efb2bf63b67f39abdde4fdeb84
-#EXTINF:-1 group-title="HS港澳台直播",连云港新闻综合
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/lygxinwenzonghe/600/index.m3u8?msisdn=2026122912024658b5be9305c1475fb279bd5708b14264&mdspid=&spid=699067&netType=0&sid=5500469369&pid=2028597139&timestamp=20261229120246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639731715&ParentNodeID=-99&assertID=5500469369&client_ip=218.28.233.106&SecurityKey=20261229120246&promotionId=&mvid=5102012621&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=81a53c8cf42a405a260a80ba28799cc7
-#EXTINF:-1 group-title="HS港澳台直播",宿迁新闻综合
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/sqxinwenzonghe/600/index.m3u8?msisdn=20261229120246e1469ad0a5634e1ba31bef8e7779c235&mdspid=&spid=699067&netType=0&sid=5500469357&pid=2028597139&timestamp=20261229120246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639731832&ParentNodeID=-99&assertID=5500469357&client_ip=218.28.233.106&SecurityKey=20261229120246&promotionId=&mvid=5102012616&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=31239b5d73343518f52f44373acde8e8
-#EXTINF:-1 group-title="HS港澳台直播",宜兴新闻综合
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/yxxwzh/50/20250604/index.m3u8?msisdn=2026122912024750d2dcfd926343d086585117b33e86dd&mdspid=&spid=699067&netType=0&sid=5910022179&pid=2028597139&timestamp=20261229120247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=955227996&ParentNodeID=-99&assertID=5910022179&client_ip=218.28.233.106&SecurityKey=20261229120247&promotionId=&mvid=5900006707&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=7acd3b756cabd06a31f9b915de55ba8c
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/jschengshi/600/index.m3u8?msisdn=20261230080244f90e9fdb2b9c40d2b387a5ef21c77a6c&mdspid=&spid=699067&netType=0&sid=5500260508&pid=2028597139&timestamp=20261230080244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=626064714&ParentNodeID=-99&assertID=5500260508&client_ip=218.28.233.106&SecurityKey=20261230080244&promotionId=&mvid=5100186409&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=6b06e03668316ae8ea21fc5d74d0ff29
+#EXTINF:-1 group-title="HS港澳台直播",淮安新闻综合
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/haxinwenzonghe/600/index.m3u8?msisdn=20261230080245a9b5f05178c547439e91e071687916d4&mdspid=&spid=699067&netType=0&sid=5500469363&pid=2028597139&timestamp=20261230080245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639731826&ParentNodeID=-99&assertID=5500469363&client_ip=218.28.233.106&SecurityKey=20261230080245&promotionId=&mvid=5102012618&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=b7e710c875d0d693c74dabd3a58e9844
+#EXTINF:-1 group-title="HS港澳台直播",南通新闻综合
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/ntxwzh/50/20250604/index.m3u8?msisdn=20261230080246bebd4a4c4bc740ac9e8132bdc1270194&mdspid=&spid=699067&netType=0&sid=5910022178&pid=2028597139&timestamp=20261230080246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=955227985&ParentNodeID=-99&assertID=5910022178&client_ip=218.28.233.106&SecurityKey=20261230080246&promotionId=&mvid=5900006706&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=50e5c3af3fff43ba67053f0fc1f1d4c2
 #EXTINF:-1 group-title="HS港澳台直播",溧水新闻综合
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/wxxwzh/50/20250604/index.m3u8?msisdn=202612291202478b766273f05c4545bba85489f19f8ae8&mdspid=&spid=699067&netType=0&sid=5500469349&pid=2028597139&timestamp=20261229120247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639737327&ParentNodeID=-99&assertID=5500469349&client_ip=218.28.233.106&SecurityKey=20261229120247&promotionId=&mvid=5102012612&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=adc16927712a700c8050fc8a7fb0bc0e
-#EXTINF:-1 group-title="HS港澳台直播",财富天下
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cftx/50/20250804/index.m3u8?msisdn=2026122912024730a0fea1599b436498e6378441d568c0&mdspid=&spid=600697&netType=0&sid=5910022193&pid=2028597139&timestamp=20261229120247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=956923159&ParentNodeID=-99&assertID=5910022193&client_ip=218.28.233.106&SecurityKey=20261229120247&promotionId=&mvid=5900006715&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=22cf988edc6f93b102e16095c6f7abb7
-#EXTINF:-1 group-title="HS港澳台直播",镇江新闻综合
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/zjxwzh/50/20251127/index.m3u8?msisdn=202612291202485a865f9aac5e4dc9897654e4b0c5e441&mdspid=&spid=699067&netType=0&sid=5500469365&pid=2028597139&timestamp=20261229120248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639731783&ParentNodeID=-99&assertID=5500469365&client_ip=218.28.233.106&SecurityKey=20261229120248&promotionId=&mvid=5102012619&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=95aa169e672dedbcd3c31e097ae44b78
-#EXTINF:-1 group-title="HS港澳台直播",海南广播电视总台新闻
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/lnysj/50/20251225/index.m3u8?msisdn=20261229120248efbad2707c834d95b0986a8eead1ae12&mdspid=&spid=600697&netType=0&sid=5910022326&pid=2028597139&timestamp=20261229120248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=962067517&ParentNodeID=-99&assertID=5910022326&client_ip=218.28.233.106&SecurityKey=20261229120248&promotionId=&mvid=5900006789&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=15eba0fde9a36056848479d086e5fd41
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/wxxwzh/50/20250604/index.m3u8?msisdn=20261230080246fd9b72ae655d4567b677a68cc6041887&mdspid=&spid=699067&netType=0&sid=5500469349&pid=2028597139&timestamp=20261230080246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639737327&ParentNodeID=-99&assertID=5500469349&client_ip=218.28.233.106&SecurityKey=20261230080246&promotionId=&mvid=5102012612&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=ade9c5ebae7ad30f53a04951670a47e1
+#EXTINF:-1 group-title="HS港澳台直播",陕西都市青春
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/sxdsqc/50/20250804/index.m3u8?msisdn=20261230080247603f5a2de36242629b1d71db7c175f0e&mdspid=&spid=600572&netType=0&sid=5910022190&pid=2028597139&timestamp=20261230080247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=956909358&ParentNodeID=-99&assertID=5910022190&client_ip=218.28.233.106&SecurityKey=20261230080247&promotionId=&mvid=5900006713&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=896b4d458a51dd38916a615eb270b9e4
+#EXTINF:-1 group-title="HS港澳台直播",陕西新闻资讯
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/sxxwzx/50/20250804/index.m3u8?msisdn=20261230080247a9d8b790ec0b438c8cf8f2e67c374b1d&mdspid=&spid=600572&netType=0&sid=5910022187&pid=2028597139&timestamp=20261230080247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=956909289&ParentNodeID=-99&assertID=5910022187&client_ip=218.28.233.106&SecurityKey=20261230080247&promotionId=&mvid=5900006710&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=ec6d0941415de8eb248cc1ee8cb1cf0c
 #EXTINF:-1 group-title="HS港澳台直播",海南广播电视总台自贸
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/lnsh/50/20251225/index.m3u8?msisdn=202612291202489efe2350d0c84d809ffa0472bd985008&mdspid=&spid=600697&netType=0&sid=5910022324&pid=2028597139&timestamp=20261229120248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=962045226&ParentNodeID=-99&assertID=5910022324&client_ip=218.28.233.106&SecurityKey=20261229120248&promotionId=&mvid=5900006792&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=41657816d063f6f60100405d826590ca
-#EXTINF:-1 group-title="HS港澳台直播",海南广播电视总台社会与法
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/lngg/50/20251225/index.m3u8?msisdn=202612291202485c37606602204fa282ba95ff5773be82&mdspid=&spid=600697&netType=0&sid=5910022323&pid=2028597139&timestamp=20261229120248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=962045223&ParentNodeID=-99&assertID=5910022323&client_ip=218.28.233.106&SecurityKey=20261229120248&promotionId=&mvid=5900006791&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=2e81457ea1db0006ad4d36e31244395a
-#EXTINF:-1 group-title="HS港澳台直播",海南广播电视总台文旅
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/lntyxx/50/20251225/index.m3u8?msisdn=20261229120248506d948221884fe08d1c473d1ef57ec6&mdspid=&spid=600697&netType=0&sid=5910022329&pid=2028597139&timestamp=20261229120248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=962067526&ParentNodeID=-99&assertID=5910022329&client_ip=218.28.233.106&SecurityKey=20261229120248&promotionId=&mvid=5900006790&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=5a1d888ab5e13744dc9b7aaad0333cac
-#EXTINF:-1 group-title="HS港澳台直播",吉林综艺文化
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/jlzywhpd/50/20261014/index.m3u8?msisdn=202612291202492879be172b894e289c0cc337fd6c7064&mdspid=&spid=600572&netType=0&sid=5910022520&pid=2028597139&timestamp=20261229120249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=968553163&ParentNodeID=-99&assertID=5910022520&client_ip=218.28.233.106&SecurityKey=20261229120249&promotionId=&mvid=5900006893&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=9b11768cbd40de284584d3348a4f13e0
-#EXTINF:-1 group-title="HS港澳台直播",建党105周年巡礼
-http://hlsztemgsplive.miguvideo.com:8080/migu/virtuallive2/5900002413/50/20210706/index.m3u8?msisdn=20261229120250b24d76f0094747469091286f64048a25&mdspid=&spid=800033&netType=0&sid=5910019527&pid=2028597139&timestamp=20261229120250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=713600957&ParentNodeID=-99&assertID=5910019527&client_ip=218.28.233.106&SecurityKey=20261229120250&promotionId=&mvid=5900002443&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=2aff51d8f43a4c1cd2d08492510d9555
-#EXTINF:-1 group-title="HS港澳台直播",新片放映厅
-http://hlsztemgsplive.miguvideo.com:8080/wd-virtuallive5100030975-75/index.m3u8?msisdn=2026122912025071044cfedbd04deaa0aff4184f8326b3&mdspid=&spid=800033&netType=0&sid=5500035175&pid=2028597139&timestamp=20261229120250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=619495952&ParentNodeID=-99&assertID=5500035175&client_ip=218.28.233.106&SecurityKey=20261229120250&promotionId=&mvid=5100030975&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=6719b5eb100780794ab0dba5e6709886
-#EXTINF:-1 group-title="HS港澳台直播",和美乡途轮播
-http://hlsztemgsplive.miguvideo.com:8080/migu/virtuallive2/5900002411/50/20210706/index.m3u8?msisdn=202612291202503e13fea8514a4539829272f2a359e22d&mdspid=&spid=800033&netType=0&sid=5910019525&pid=2028597139&timestamp=20261229120250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=713591450&ParentNodeID=-99&assertID=5910019525&client_ip=218.28.233.106&SecurityKey=20261229120250&promotionId=&mvid=5900002421&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=153ce2a306fbebdd316d73e7ad5c609a
-#EXTINF:-1 group-title="HS港澳台直播",南方影视
-http://hlsztemgsplive.miguvideo.com:8080/wd_r1/2018/nfmedia/nfys/1000/index.m3u8?msisdn=20261229120250b05d8db5357d49a5a8bb5e226c610091&mdspid=&spid=699054&netType=0&sid=2206173738&pid=2028597139&timestamp=20261229120250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=614961829&ParentNodeID=-99&assertID=2206173738&client_ip=218.28.233.106&SecurityKey=20261229120250&promotionId=&mvid=2206173738&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=484d0028e226e176058d59353eef313a
-#EXTINF:-1 group-title="HS港澳台直播",书画
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/ydcmxdm/50/20251225/index.m3u8?msisdn=20261229120251884ca4843b394130b6c2f47c2d30a1e3&mdspid=&spid=600603&netType=0&sid=5910022524&pid=2028597139&timestamp=20261229120251&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=968663920&ParentNodeID=-99&assertID=5910022524&client_ip=218.28.233.106&SecurityKey=20261229120251&promotionId=&mvid=5900006894&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=bddf71eb6a78b7669de7bc0e1b757369
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/lnsh/50/20251225/index.m3u8?msisdn=202612300802480e56377c50714b98a68c79aa76ef180a&mdspid=&spid=600697&netType=0&sid=5910022324&pid=2028597139&timestamp=20261230080248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=962045226&ParentNodeID=-99&assertID=5910022324&client_ip=218.28.233.106&SecurityKey=20261230080248&promotionId=&mvid=5900006792&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=c8799aa0a2d404f4eb60802d1317c3ca
+#EXTINF:-1 group-title="HS港澳台直播",吉林生活
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/jlshpd/50/20261014/index.m3u8?msisdn=2026123008024841af6b71dfd4496a8e23d900c9e29612&mdspid=&spid=600572&netType=0&sid=5910022519&pid=2028597139&timestamp=20261230080248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=968553133&ParentNodeID=-99&assertID=5910022519&client_ip=218.28.233.106&SecurityKey=20261230080248&promotionId=&mvid=5900006890&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=8da439222072f911fb865793e77bedfc
+#EXTINF:-1 group-title="HS港澳台直播",吉林乡村
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/jlxcpd/50/20261014/index.m3u8?msisdn=2026123008024953949fbac47149c9b4106ae7c36567f3&mdspid=&spid=600572&netType=0&sid=5910022521&pid=2028597139&timestamp=20261230080249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=968553176&ParentNodeID=-99&assertID=5910022521&client_ip=218.28.233.106&SecurityKey=20261230080249&promotionId=&mvid=5900006891&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=224167aada61eae18239313c1b436444
+#EXTINF:-1 group-title="HS港澳台直播",吉林都市
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/jldspd/50/20261014/index.m3u8?msisdn=202612300802498593f5acc2624530959a23346c7e3fd0&mdspid=&spid=600572&netType=0&sid=5910022523&pid=2028597139&timestamp=20261230080249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=968553190&ParentNodeID=-99&assertID=5910022523&client_ip=218.28.233.106&SecurityKey=20261230080249&promotionId=&mvid=5900006889&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=291e2675ceecee7d2870e7a829f6057e
+#EXTINF:-1 group-title="HS港澳台直播",山东教育
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/sdjyws/50/20250915/index.m3u8?msisdn=2026123008025191c64df89dc9407fbcbe9b9b9ac59390&mdspid=&spid=600697&netType=0&sid=5910022199&pid=2028597139&timestamp=20261230080251&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609154353&ParentNodeID=-99&assertID=5910022199&client_ip=218.28.233.106&SecurityKey=20261230080251&promotionId=&mvid=2200208305&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=3e5f10a2308f9f302319a66313323359
 #EXTINF:-1 group-title="HS港澳台直播",熊猫01
-http://hlsztemgsplive.miguvideo.com:8080/ws_x/2018/xiongmao/HD/1000/index.m3u8?msisdn=2026122912025119c47ede4b1d468ab74e8d52e7ff2264&mdspid=&spid=699004&netType=0&sid=2202634723&pid=2028597139&timestamp=20261229120251&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609158151&ParentNodeID=-99&assertID=2202634723&client_ip=218.28.233.106&SecurityKey=20261229120251&promotionId=&mvid=2202634723&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=71f7ca796513617fd759ce05d07992d9
+http://hlsztemgsplive.miguvideo.com:8080/ws_x/2018/xiongmao/HD/1000/index.m3u8?msisdn=20261230080251bd72a1c981024eea89b74a063c568225&mdspid=&spid=699004&netType=0&sid=2202634723&pid=2028597139&timestamp=20261230080251&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609158151&ParentNodeID=-99&assertID=2202634723&client_ip=218.28.233.106&SecurityKey=20261230080251&promotionId=&mvid=2202634723&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=20c40b38a6f0354b4ba6f4b3db112957
 #EXTINF:-1 group-title="HS港澳台直播",熊猫1
-http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/xiongmao01/1000/index.m3u8?msisdn=202612291202520caadc2b5b2f4ead8ab5e627407db1e2&mdspid=&spid=699004&netType=0&sid=2200200699&pid=2028597139&timestamp=20261229120252&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608933610&ParentNodeID=-99&assertID=2200200699&client_ip=218.28.233.106&SecurityKey=20261229120252&promotionId=&mvid=2200200699&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=f51e6c332729b4a31decccfc1e1d3313
+http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/xiongmao01/1000/index.m3u8?msisdn=202612300802510dc68cdf9b5b429aa5f33a95ea24cf77&mdspid=&spid=699004&netType=0&sid=2200200699&pid=2028597139&timestamp=20261230080251&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608933610&ParentNodeID=-99&assertID=2200200699&client_ip=218.28.233.106&SecurityKey=20261230080251&promotionId=&mvid=2200200699&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=72e4960ad0334281af9cdb08e3f68708
 #EXTINF:-1 group-title="HS港澳台直播",熊猫2
-http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/xiongmao02/1000/index.m3u8?msisdn=202612291202526a86fdc52ffb4cd68d27e0c84ac1f4bc&mdspid=&spid=699004&netType=0&sid=2200200717&pid=2028597139&timestamp=20261229120252&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608933640&ParentNodeID=-99&assertID=2200200717&client_ip=218.28.233.106&SecurityKey=20261229120252&promotionId=&mvid=2200200717&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=79cce5d6f71af9d4cdcfb5148b67509c
+http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/xiongmao02/1000/index.m3u8?msisdn=2026123008025108289717b00047b88b4c3750859e15bc&mdspid=&spid=699004&netType=0&sid=2200200717&pid=2028597139&timestamp=20261230080251&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608933640&ParentNodeID=-99&assertID=2200200717&client_ip=218.28.233.106&SecurityKey=20261230080251&promotionId=&mvid=2200200717&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=5be1c4f881d188945d0738d429b9851d
 #EXTINF:-1 group-title="HS港澳台直播",熊猫3
-http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/xiongmao03/1000/index.m3u8?msisdn=20261229120252ed745fde9b354543b5c2bdc12c221456&mdspid=&spid=699004&netType=0&sid=2200200738&pid=2028597139&timestamp=20261229120252&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608934619&ParentNodeID=-99&assertID=2200200738&client_ip=218.28.233.106&SecurityKey=20261229120252&promotionId=&mvid=2200200738&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=d1e3c9ec527f2d3284aaba636f001073
+http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/xiongmao03/1000/index.m3u8?msisdn=2026123008025258ee4da94a6b4c0aba72f095e4a45d0c&mdspid=&spid=699004&netType=0&sid=2200200738&pid=2028597139&timestamp=20261230080252&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608934619&ParentNodeID=-99&assertID=2200200738&client_ip=218.28.233.106&SecurityKey=20261230080252&promotionId=&mvid=2200200738&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=a6f5c7ecb6b16e0eae4dbe8a4acebe17
 #EXTINF:-1 group-title="HS港澳台直播",熊猫4
-http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/xiongmao04/1000/index.m3u8?msisdn=20261229120252e998daf4b15a4f80b5197bfd69e648dd&mdspid=&spid=699004&netType=0&sid=2200200771&pid=2028597139&timestamp=20261229120252&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608934721&ParentNodeID=-99&assertID=2200200771&client_ip=218.28.233.106&SecurityKey=20261229120252&promotionId=&mvid=2200200771&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=c1ca7ad163637150c0d1e1ff201885ec
+http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/xiongmao04/1000/index.m3u8?msisdn=20261230080252b91339a1b28b4b24aaef1b4fdf3d7a38&mdspid=&spid=699004&netType=0&sid=2200200771&pid=2028597139&timestamp=20261230080252&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608934721&ParentNodeID=-99&assertID=2200200771&client_ip=218.28.233.106&SecurityKey=20261230080252&promotionId=&mvid=2200200771&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=a2f3de99cfca57fa7cef7f133514e033
 #EXTINF:-1 group-title="HS港澳台直播",熊猫5
-http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/xiongmao05/1000/index.m3u8?msisdn=202612291202524c3655ea7e5c46de8ed7fe348b6fec6d&mdspid=&spid=699004&netType=0&sid=2200200791&pid=2028597139&timestamp=20261229120252&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608935104&ParentNodeID=-99&assertID=2200200791&client_ip=218.28.233.106&SecurityKey=20261229120252&promotionId=&mvid=2200200791&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=cb5cb5d8e66c7898123c36b82be4c88d
+http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/xiongmao05/1000/index.m3u8?msisdn=20261230080252d7b7595853e74d9b805da92f544c653a&mdspid=&spid=699004&netType=0&sid=2200200791&pid=2028597139&timestamp=20261230080252&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608935104&ParentNodeID=-99&assertID=2200200791&client_ip=218.28.233.106&SecurityKey=20261230080252&promotionId=&mvid=2200200791&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=30641660b80abc2b3316e7b51babb497
 #EXTINF:-1 group-title="HS港澳台直播",熊猫6
-http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/xiongmao06/1000/index.m3u8?msisdn=2026122912025208f455c6ee4347c2b8d9a69b137e0cdb&mdspid=&spid=699004&netType=0&sid=2200200817&pid=2028597139&timestamp=20261229120252&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608935797&ParentNodeID=-99&assertID=2200200817&client_ip=218.28.233.106&SecurityKey=20261229120252&promotionId=&mvid=2200200817&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=c77a4e62abe1e0611ca0619e3fe66570
+http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/xiongmao06/1000/index.m3u8?msisdn=20261230080252511209030d2742b3ae2eab2abeb9e8f9&mdspid=&spid=699004&netType=0&sid=2200200817&pid=2028597139&timestamp=20261230080252&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608935797&ParentNodeID=-99&assertID=2200200817&client_ip=218.28.233.106&SecurityKey=20261230080252&promotionId=&mvid=2200200817&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=54e63060c22b161986f1c0ea5c00dc39
 #EXTINF:-1 group-title="HS港澳台直播",熊猫7
-http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/xiongmao07/1000/index.m3u8?msisdn=20261229120253d3760de8fe7a4346b943bdf00cc43eee&mdspid=&spid=699004&netType=0&sid=2200192831&pid=2028597139&timestamp=20261229120253&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609169286&ParentNodeID=-99&assertID=2200192831&client_ip=218.28.233.106&SecurityKey=20261229120253&promotionId=&mvid=2200192831&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=ddbbfd06447bdb038b340545b683a702
+http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/xiongmao07/1000/index.m3u8?msisdn=20261230080252d5e4496f31fd41f5ab379b20b93d058f&mdspid=&spid=699004&netType=0&sid=2200192831&pid=2028597139&timestamp=20261230080252&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609169286&ParentNodeID=-99&assertID=2200192831&client_ip=218.28.233.106&SecurityKey=20261230080252&promotionId=&mvid=2200192831&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=230149ba4b689ec575d440a9539342b5
 #EXTINF:-1 group-title="HS港澳台直播",熊猫8
-http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/xiongmao08/1000/index.m3u8?msisdn=20261229120253e3464e5649aa4ed2a0841997a0c74122&mdspid=&spid=699004&netType=0&sid=2200192881&pid=2028597139&timestamp=20261229120253&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609169287&ParentNodeID=-99&assertID=2200192881&client_ip=218.28.233.106&SecurityKey=20261229120253&promotionId=&mvid=2200192881&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=243a42db4a61823923ca932b1c2bcfec
+http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/xiongmao08/1000/index.m3u8?msisdn=20261230080252e1731a108d804a1dba4386d64b23075b&mdspid=&spid=699004&netType=0&sid=2200192881&pid=2028597139&timestamp=20261230080252&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609169287&ParentNodeID=-99&assertID=2200192881&client_ip=218.28.233.106&SecurityKey=20261230080252&promotionId=&mvid=2200192881&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=69ef0abd8f90767fa234db53de86929d
 #EXTINF:-1 group-title="HS港澳台直播",熊猫9
-http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/xiongmao09/1000/index.m3u8?msisdn=20261229120253102f0a0e725e4484be420ac4a4c2d05f&mdspid=&spid=699004&netType=0&sid=2200192899&pid=2028597139&timestamp=20261229120253&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609169226&ParentNodeID=-99&assertID=2200192899&client_ip=218.28.233.106&SecurityKey=20261229120253&promotionId=&mvid=2200192899&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=24536e3735c9f69d1d199e60288c3824
+http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/xiongmao09/1000/index.m3u8?msisdn=20261230080253e344c2c9b5af4caf8589315f5dcaad7f&mdspid=&spid=699004&netType=0&sid=2200192899&pid=2028597139&timestamp=20261230080253&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609169226&ParentNodeID=-99&assertID=2200192899&client_ip=218.28.233.106&SecurityKey=20261230080253&promotionId=&mvid=2200192899&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=4f7490c5be96f84d79f585f8b720ef9b
 #EXTINF:-1 group-title="HS港澳台直播",熊猫10
-http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/xiongmao10/1000/index.m3u8?msisdn=20261229120253c9b9f0055ee34bcdbd4d24c020713665&mdspid=&spid=699004&netType=0&sid=2200192937&pid=2028597139&timestamp=20261229120253&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609169285&ParentNodeID=-99&assertID=2200192937&client_ip=218.28.233.106&SecurityKey=20261229120253&promotionId=&mvid=2200192937&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=6a4cdc33ec530fa6c9c68159af5ef6bd
-#EXTINF:-1 group-title="HS港澳台直播",最强综艺趴
-http://hlsztemgsplive.miguvideo.com:8080/wd_r3/cctv/zuiqiangzongyi/600/index.m3u8?msisdn=20261229120253ebe78c1402a249aaab69f6682d56896c&mdspid=&spid=699004&netType=0&sid=5500315654&pid=2028597139&timestamp=20261229120253&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=629942228&ParentNodeID=-99&assertID=5500315654&client_ip=218.28.233.106&SecurityKey=20261229120253&promotionId=&mvid=5101034202&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=e1ce63d5ba170e741fedcc3f77ab9788
-#EXTINF:-1 group-title="HS港澳台直播",新动力量创一流
-http://hlsztemgsplive.miguvideo.com:8080/migu/virtuallive2/5900002409/50/20210706/index.m3u8?msisdn=202612291202548e39a1030df743518935f0368f1d6871&mdspid=&spid=800033&netType=0&sid=5910019523&pid=2028597139&timestamp=20261229120254&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=713589837&ParentNodeID=-99&assertID=5910019523&client_ip=218.28.233.106&SecurityKey=20261229120254&promotionId=&mvid=5900002419&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=29dbae4ba2bc24fad59080800ce26dd2
-#EXTINF:-1 group-title="HS港澳台直播",中华特产
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/zhtc/50/20251103/index.m3u8?msisdn=20261229120254b4dc10cd740240ab9d2344bc93cad3a2&mdspid=&spid=600697&netType=0&sid=5910022295&pid=2028597139&timestamp=20261229120254&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=959986618&ParentNodeID=-99&assertID=5910022295&client_ip=218.28.233.106&SecurityKey=20261229120254&promotionId=&mvid=5900006771&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=9c2785ce896a974c4f2f9a1525b9f276
-#EXTINF:-1 group-title="HS港澳台直播",环球旅游
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/hqly/50/20250915/index.m3u8?msisdn=202612291202547b0530f3c0db4b3fab2287801b71a413&mdspid=&spid=600697&netType=0&sid=5910022200&pid=2028597139&timestamp=20261229120254&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=958475356&ParentNodeID=-99&assertID=5910022200&client_ip=218.28.233.106&SecurityKey=20261229120254&promotionId=&mvid=5900006723&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=bdf6af90bb5727429e25bfa64a6fa869
+http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/xiongmao10/1000/index.m3u8?msisdn=20261230080253c4a870ad44774de5ae74f1981ed277b8&mdspid=&spid=699004&netType=0&sid=2200192937&pid=2028597139&timestamp=20261230080253&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609169285&ParentNodeID=-99&assertID=2200192937&client_ip=218.28.233.106&SecurityKey=20261230080253&promotionId=&mvid=2200192937&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=0452672720cc0a1991dca3a455011f25
 #EXTINF:-1 group-title="HS港澳台直播",MTV80s
 http://iuhqittr.otttv.pw/iptv/TH7AMEND7RFRKH77776RQDDT/31558/index.m3u8
 #EXTINF:-1 group-title="HS港澳台直播",MTV90s
